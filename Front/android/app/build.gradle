@@ -1,0 +1,54 @@
+plugins { id 'com.android.application' }
+
+def configuredOrigin = providers.gradleProperty('campusApiOrigin').orNull
+if (configuredOrigin) {
+    def uri = new URI(configuredOrigin)
+    if (uri.scheme != 'https' || !uri.host || uri.userInfo || uri.query || uri.fragment || !(uri.path in ['', '/'])) {
+        throw new GradleException('campusApiOrigin must be an HTTPS origin without a path or credentials')
+    }
+    configuredOrigin = 'https://' + uri.rawAuthority
+}
+def connected = configuredOrigin != null || providers.gradleProperty('campusConnected').orNull == 'true'
+android {
+    namespace 'dev.mlteam.baekseokcampus'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'dev.mlteam.baekseokcampus'
+        minSdk 26
+        targetSdk 36
+        versionCode 5
+        versionName '0.5'
+        buildConfigField 'boolean', 'OFFLINE', (!connected).toString()
+    }
+    buildFeatures { buildConfig true }
+    buildTypes {
+        debug {
+            applicationIdSuffix '.debug'
+            buildConfigField 'String', 'APP_ORIGIN', '"' + (connected ? (configuredOrigin ?: 'http://localhost:5000') : 'https://appassets.androidplatform.net') + '"'
+        }
+        release {
+            buildConfigField 'String', 'APP_ORIGIN', '"' + (configuredOrigin ?: 'https://appassets.androidplatform.net') + '"'
+        }
+    }
+}
+
+// 웹 Front와 동일한 vite 빌드(index.html)를 APK assets에 그대로 넣는다.
+def front = rootProject.projectDir.parentFile
+def webAssets = layout.buildDirectory.dir('generated/campusWeb')
+def buildWeb = tasks.register('buildCampusWeb', Exec) {
+    workingDir front
+    inputs.files(fileTree(new File(front, 'src')), new File(front, 'index.html'),
+        new File(front, 'vite.config.js'), new File(front, 'package-lock.json'),
+        fileTree(new File(front, 'public')))
+    inputs.property('connected', connected)
+    outputs.dir(webAssets)
+    // Render 등 HTTPS 원본이면 그 API로 빌드 → 폰 단독(USB reverse 불필요)
+    environment 'VITE_API_URL', (configuredOrigin ?: 'http://localhost:5000') + '/api'
+    commandLine 'node', 'node_modules/vite/bin/vite.js', 'build',
+        '--outDir', webAssets.get().asFile.absolutePath, '--emptyOutDir'
+}
+android.sourceSets.main.assets.srcDir(webAssets)
+tasks.named('preBuild').configure { dependsOn buildWeb }
+tasks.matching { it.name == 'preReleaseBuild' }.configureEach {
+    doFirst { if (connected && !configuredOrigin) throw new GradleException('Set -PcampusApiOrigin=https://your-api-host for release') }
+}

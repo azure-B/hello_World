@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="React + Vite + Framer Motion 스타터 템플릿" />
+    <title>백석대학교 학생 맞춤 AI 비서</title>
+    
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/2.3.0/iconify-icon.min.js"></script>
+    <!-- forms 플러그인 제외: 전역 input/select 스타일이 DemoControls·대시보드 CSS를 배포본에서 덮어씀 -->
+    <script src="https://cdn.tailwindcss.com?plugins=container-queries"></script>
+    <script>
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              fontFamily: {
+                sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                display: ['Outfit', 'Pretendard', 'sans-serif'],
+                myeongjo: ['Nanum Myeongjo', 'serif'],
+              },
+              colors: {
+                baekseok: {
+                  50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe',
+                  500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+                  800: '#1e40af', 900: '#00236f', 950: '#071233',
+                }
+              },
+              boxShadow: {
+                'glow-blue': '0 10px 30px -5px rgba(37, 99, 235, 0.35)',
+                'card-glass': '0 20px 40px -15px rgba(15, 23, 42, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8) inset',
+                'float': '0 16px 36px -10px rgba(0, 35, 111, 0.15)',
+              },
+              animation: {
+                'float-slow': 'float 8s ease-in-out infinite',
+                'pulse-subtle': 'pulseSubtle 4s ease-in-out infinite',
+                'shimmer': 'shimmer 2.5s infinite linear',
+              },
+              keyframes: {
+                float: {
+                  '0%, 100%': { transform: 'translateY(0px)' },
+                  '50%': { transform: 'translateY(-8px)' },
+                },
+                pulseSubtle: {
+                  '0%, 100%': { opacity: '0.4' },
+                  '50%': { opacity: '0.75' },
+                },
+                shimmer: {
+                  '0%': { transform: 'translateX(-150%) skewX(-20deg)' },
+                  '100%': { transform: 'translateX(250%) skewX(-20deg)' }
+                }
+              }
+            }
+          }
+        }
+    </script>
+    <style>
+      body {
+        -webkit-tap-highlight-color: transparent;
+        font-family: 'Pretendard', -apple-system, sans-serif;
+        overscroll-behavior-y: none;
+      }
+      .safe-top {
+        padding-top: max(env(safe-area-inset-top, 0px), 16px);
+      }
+      .safe-bottom {
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), 20px);
+      }
+      .watermark-motto {
+        font-family: 'Nanum Myeongjo', serif;
+        letter-spacing: -0.04em;
+        line-height: 1.15;
+      }
+      .field-transition {
+        transition: max-height 0.45s cubic-bezier(0.16, 1, 0.3, 1), 
+                    opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+                    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                    margin-top 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+

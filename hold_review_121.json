@@ -1,0 +1,3934 @@
+[
+  {
+    "id": "audio_011",
+    "source": "others\\crowd-audio\\label_0\\0001601_Amusement_Park_Prater_in_Vienna_Austria_1_.wav",
+    "filename": "0001601_Amusement_Park_Prater_in_Vienna_Austria_1_.wav",
+    "duration_seconds": 8.359183673469389,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 40.575916230366495,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      40.575916230366495,
+      39.92146596858638,
+      37.565445026178004,
+      36.518324607329845
+    ],
+    "gain_labels": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.214,
+    "bootstrap_score_intervals": [
+      [
+        28.79581151832461,
+        49.738219895287955
+      ],
+      [
+        28.272251308900522,
+        49.21465968586387
+      ],
+      [
+        27.748691099476442,
+        46.07329842931938
+      ],
+      [
+        24.60732984293194,
+        44.24083769633508
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_012",
+    "source": "others\\crowd-audio\\label_0\\0001629_in_cafe_2.wav",
+    "filename": "0001629_in_cafe_2.wav",
+    "duration_seconds": 26.837913832199547,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 62.04188481675392,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      62.04188481675392,
+      62.95811518324608,
+      63.481675392670155,
+      60.6020942408377
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.697,
+    "bootstrap_score_intervals": [
+      [
+        52.35602094240838,
+        71.20418848167539
+      ],
+      [
+        52.35602094240838,
+        73.03664921465969
+      ],
+      [
+        51.832460732984295,
+        73.56020942408377
+      ],
+      [
+        51.57068062827225,
+        68.58638743455498
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_017",
+    "source": "others\\crowd-audio\\label_0\\0002630_movieambience3.wav",
+    "filename": "0002630_movieambience3.wav",
+    "duration_seconds": 7.784489795918367,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 36.910994764397905,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      36.910994764397905,
+      36.2565445026178,
+      35.73298429319372,
+      35.47120418848168
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.7475,
+    "bootstrap_score_intervals": [
+      [
+        24.083769633507853,
+        43.723821989528766
+      ],
+      [
+        24.077225130890053,
+        43.455497382198956
+      ],
+      [
+        23.82198952879581,
+        41.8848167539267
+      ],
+      [
+        23.81544502617801,
+        40.83769633507853
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_018",
+    "source": "others\\crowd-audio\\label_0\\0002672_University_Indoor_crowd_auditorium_1.wav",
+    "filename": "0002672_University_Indoor_crowd_auditorium_1.wav",
+    "duration_seconds": 10.396009070294784,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 39.00523560209424,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      39.00523560209424,
+      38.61256544502618,
+      35.99476439790576,
+      34.68586387434554
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.4825,
+    "bootstrap_score_intervals": [
+      [
+        31.675392670157066,
+        47.90575916230366
+      ],
+      [
+        30.628272251308896,
+        46.07329842931937
+      ],
+      [
+        28.79581151832461,
+        42.67015706806283
+      ],
+      [
+        28.01047120418848,
+        39.27356020942405
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_022",
+    "source": "others\\crowd-audio\\label_0\\0003512_Group_Talk_of_a_crowd.wav",
+    "filename": "0003512_Group_Talk_of_a_crowd.wav",
+    "duration_seconds": 7.314285714285715,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 40.575916230366495,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      40.575916230366495,
+      39.3979057591623,
+      39.3979057591623,
+      39.13612565445026
+    ],
+    "gain_labels": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.449,
+    "bootstrap_score_intervals": [
+      [
+        35.6020942408377,
+        45.287958115183244
+      ],
+      [
+        35.6020942408377,
+        44.76439790575917
+      ],
+      [
+        35.5955497382199,
+        44.240837696335085
+      ],
+      [
+        34.54842931937173,
+        43.985602094240804
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_024",
+    "source": "others\\crowd-audio\\label_0\\0003593_R15-72-Men_Talking_and_Arguing.wav",
+    "filename": "0003593_R15-72-Men_Talking_and_Arguing.wav",
+    "duration_seconds": 17.65528344671202,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 64.13612565445025,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      64.13612565445025,
+      64.52879581151832,
+      65.0523560209424,
+      66.09947643979058
+    ],
+    "gain_labels": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "temporal_stability_fraction": 0.429,
+    "bootstrap_score_intervals": [
+      [
+        58.1151832460733,
+        68.06282722513089
+      ],
+      [
+        58.37696335078534,
+        68.84816753926701
+      ],
+      [
+        59.16230366492147,
+        69.63350785340315
+      ],
+      [
+        59.947643979057595,
+        70.15706806282722
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_031",
+    "source": "others\\crowd-audio\\label_0\\0004697_S12-10_Low_crowd_murmur_and_bell_ring.wav",
+    "filename": "0004697_S12-10_Low_crowd_murmur_and_bell_ring.wav",
+    "duration_seconds": 17.48467120181406,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 39.26701570680628,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      39.26701570680628,
+      39.659685863874344,
+      39.659685863874344,
+      38.61256544502618
+    ],
+    "gain_labels": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.506,
+    "bootstrap_score_intervals": [
+      [
+        30.628272251308896,
+        45.811518324607334
+      ],
+      [
+        31.151832460732987,
+        45.81151832460733
+      ],
+      [
+        31.151832460732987,
+        45.81151832460733
+      ],
+      [
+        30.89005235602094,
+        44.76439790575916
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_032",
+    "source": "others\\crowd-audio\\label_0\\0004756_CRWDWalla_Conference_Room_Walla_American_English_02_ShaneVincent_GSC24_FUMA-AmbeoVR.wav",
+    "filename": "0004756_CRWDWalla_Conference_Room_Walla_American_English_02_ShaneVincent_GSC24_FUMA-AmbeoVR.wav",
+    "duration_seconds": 23.68907029478458,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 40.575916230366495,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      40.575916230366495,
+      38.61256544502618,
+      38.35078534031414,
+      37.56544502617801
+    ],
+    "gain_labels": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.177,
+    "bootstrap_score_intervals": [
+      [
+        31.675392670157066,
+        47.64397905759162
+      ],
+      [
+        31.413612565445025,
+        46.596858638743456
+      ],
+      [
+        30.89005235602094,
+        45.026178010471206
+      ],
+      [
+        29.581151832460733,
+        42.93193717277487
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_033",
+    "source": "others\\crowd-audio\\label_0\\0004909_G28-02-Interior_Crowds_Murmuring.wav",
+    "filename": "0004909_G28-02-Interior_Crowds_Murmuring.wav",
+    "duration_seconds": 19.076167800453515,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 37.43455497382199,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      37.43455497382199,
+      36.2565445026178,
+      34.16230366492147,
+      29.18848167539267
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.6585,
+    "bootstrap_score_intervals": [
+      [
+        27.748691099476442,
+        46.33507853403142
+      ],
+      [
+        25.916230366492144,
+        46.07329842931938
+      ],
+      [
+        23.298429319371728,
+        45.55628272251305
+      ],
+      [
+        19.10994764397906,
+        36.655759162303625
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_038",
+    "source": "others\\crowd-audio\\label_0\\0005237_CREAHmn_Crowd_Of_Zombies_Groaning_Increasing_Intensity_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "filename": "0005237_CREAHmn_Crowd_Of_Zombies_Groaning_Increasing_Intensity_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "duration_seconds": 23.364603174603175,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 41.361256544502616,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      41.361256544502616,
+      38.089005235602095,
+      35.99476439790576,
+      31.54450261780105
+    ],
+    "gain_labels": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.0055,
+    "bootstrap_score_intervals": [
+      [
+        26.17801047120419,
+        49.21465968586387
+      ],
+      [
+        24.86256544502618,
+        46.33507853403142
+      ],
+      [
+        23.298429319371728,
+        43.19371727748691
+      ],
+      [
+        20.67408376963351,
+        38.481675392670155
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_048",
+    "source": "others\\crowd-audio\\label_0\\0006207_Generic_Crowd_Noise.wav",
+    "filename": "0006207_Generic_Crowd_Noise.wav",
+    "duration_seconds": 1.9396145124716553,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_050",
+    "source": "others\\crowd-audio\\label_0\\0006316_ambience_cafe_burger_king_city_Moscow.wav",
+    "filename": "0006316_ambience_cafe_burger_king_city_Moscow.wav",
+    "duration_seconds": 6.24,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 71.20418848167539,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      71.20418848167539,
+      68.45549738219894,
+      65.05235602094241,
+      58.50785340314136
+    ],
+    "gain_labels": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "temporal_stability_fraction": 0.0065,
+    "bootstrap_score_intervals": [
+      [
+        60.20942408376963,
+        75.91623036649214
+      ],
+      [
+        59.94109947643979,
+        72.77486910994764
+      ],
+      [
+        56.54450261780105,
+        68.32460732984293
+      ],
+      [
+        52.09424083769634,
+        64.13612565445025
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_051",
+    "source": "others\\crowd-audio\\label_0\\0006603_R08-19-Pre-Teens_in_School_Yard.wav",
+    "filename": "0006603_R08-19-Pre-Teens_in_School_Yard.wav",
+    "duration_seconds": 22.582086167800455,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 39.79057591623037,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      39.79057591623037,
+      38.089005235602095,
+      37.04188481675393,
+      34.947643979057595
+    ],
+    "gain_labels": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.0535,
+    "bootstrap_score_intervals": [
+      [
+        34.81675392670157,
+        46.8586387434555
+      ],
+      [
+        32.98429319371727,
+        45.81151832460733
+      ],
+      [
+        31.675392670157066,
+        44.24083769633508
+      ],
+      [
+        29.31937172774869,
+        40.83769633507853
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_053",
+    "source": "others\\crowd-audio\\label_0\\0007354_crowd_int_high_school_hallway_light_girls_voices_nearby_short.wav",
+    "filename": "0007354_crowd_int_high_school_hallway_light_girls_voices_nearby_short.wav",
+    "duration_seconds": 15.348684807256236,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 48.69109947643979,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      48.69109947643979,
+      46.46596858638743,
+      45.15706806282722,
+      39.3979057591623
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.4795,
+    "bootstrap_score_intervals": [
+      [
+        33.50130890052356,
+        58.37696335078534
+      ],
+      [
+        32.98429319371727,
+        54.71858638743452
+      ],
+      [
+        32.460732984293195,
+        52.88612565445023
+      ],
+      [
+        31.930628272251305,
+        47.90575916230366
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_058",
+    "source": "others\\crowd-audio\\label_0\\0010362_peopletalking.wav",
+    "filename": "0010362_peopletalking.wav",
+    "duration_seconds": 0.8653514739229025,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_066",
+    "source": "others\\crowd-audio\\label_1\\0000563_chattering_crowd.wav",
+    "filename": "0000563_chattering_crowd.wav",
+    "duration_seconds": 13.685646258503402,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 43.19371727748691,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      43.19371727748691,
+      42.539267015706805,
+      41.49214659685864,
+      38.61256544502618
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.2825,
+    "bootstrap_score_intervals": [
+      [
+        38.74345549738219,
+        47.382198952879584
+      ],
+      [
+        37.43455497382199,
+        45.811518324607334
+      ],
+      [
+        36.11910994764398,
+        44.502617801047116
+      ],
+      [
+        32.72251308900523,
+        42.14659685863874
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_073",
+    "source": "others\\crowd-audio\\label_1\\0001525_NensFesta_1.wav",
+    "filename": "0001525_NensFesta_1.wav",
+    "duration_seconds": 26.516303854875282,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 65.44502617801047,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      65.44502617801047,
+      65.31413612565444,
+      65.83769633507853,
+      63.481675392670155
+    ],
+    "gain_labels": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "temporal_stability_fraction": 0.299,
+    "bootstrap_score_intervals": [
+      [
+        54.18848167539267,
+        72.51308900523561
+      ],
+      [
+        53.92015706806282,
+        72.77486910994764
+      ],
+      [
+        53.66492146596858,
+        73.03664921465969
+      ],
+      [
+        52.35602094240838,
+        70.68062827225131
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_079",
+    "source": "others\\crowd-audio\\label_1\\0002436_Crowd3.wav",
+    "filename": "0002436_Crowd3.wav",
+    "duration_seconds": 25.56517006802721,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 36.910994764397905,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      36.910994764397905,
+      35.994764397905755,
+      35.994764397905755,
+      35.73298429319372
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.7865,
+    "bootstrap_score_intervals": [
+      [
+        30.628272251308903,
+        43.45549738219895
+      ],
+      [
+        30.36649214659686,
+        42.93848167539264
+      ],
+      [
+        30.36649214659686,
+        42.40837696335078
+      ],
+      [
+        30.36649214659686,
+        40.31413612565445
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_081",
+    "source": "others\\crowd-audio\\label_1\\0002522_M_Murmur_-_Staggered.wav",
+    "filename": "0002522_M_Murmur_-_Staggered.wav",
+    "duration_seconds": 11.888616780045352,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 41.361256544502616,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      41.361256544502616,
+      42.27748691099477,
+      40.968586387434556,
+      34.68586387434554
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.2005,
+    "bootstrap_score_intervals": [
+      [
+        29.05759162303665,
+        49.476439790575924
+      ],
+      [
+        29.31282722513089,
+        51.047120418848166
+      ],
+      [
+        28.272251308900522,
+        48.167539267015705
+      ],
+      [
+        25.130890052356026,
+        43.717277486910994
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_082",
+    "source": "others\\crowd-audio\\label_1\\0002609_050811_-_Rijeka_-_Peek_and_Poke_-_Laetita_Sonami.wav",
+    "filename": "0002609_050811_-_Rijeka_-_Peek_and_Poke_-_Laetita_Sonami.wav",
+    "duration_seconds": 20.38231292517007,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 37.696335078534034,
+    "event_dominated_fraction": 0.2857142857142857,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      37.696335078534034,
+      37.56544502617801,
+      37.56544502617801,
+      36.78010471204189
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.793,
+    "bootstrap_score_intervals": [
+      [
+        33.246073298429316,
+        40.31413612565445
+      ],
+      [
+        32.72251308900523,
+        40.31413612565445
+      ],
+      [
+        32.460732984293195,
+        40.31413612565445
+      ],
+      [
+        31.675392670157066,
+        40.052356020942405
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_084",
+    "source": "others\\crowd-audio\\label_1\\0002616_Crowd2.wav",
+    "filename": "0002616_Crowd2.wav",
+    "duration_seconds": 20.66575963718821,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 37.696335078534034,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      37.696335078534034,
+      37.30366492146597,
+      36.25654450261781,
+      36.25654450261781
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.8545,
+    "bootstrap_score_intervals": [
+      [
+        30.36649214659686,
+        42.93193717277487
+      ],
+      [
+        30.104712041884817,
+        42.14659685863874
+      ],
+      [
+        29.05759162303665,
+        41.8848167539267
+      ],
+      [
+        28.79581151832461,
+        42.14659685863874
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_085",
+    "source": "others\\crowd-audio\\label_1\\0002696_Cello_Crowd_Ambience.wav",
+    "filename": "0002696_Cello_Crowd_Ambience.wav",
+    "duration_seconds": 23.325147392290248,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 42.40837696335078,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      42.40837696335078,
+      36.78010471204188,
+      31.02094240837696,
+      23.16753926701571
+    ],
+    "gain_labels": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.0,
+    "bootstrap_score_intervals": [
+      [
+        35.07853403141362,
+        46.59685863874346
+      ],
+      [
+        30.104712041884817,
+        42.67015706806283
+      ],
+      [
+        25.130890052356026,
+        36.64921465968587
+      ],
+      [
+        15.706806282722512,
+        29.581151832460733
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_087",
+    "source": "others\\crowd-audio\\label_1\\0002819_Symphony_Warm_Up.wav",
+    "filename": "0002819_Symphony_Warm_Up.wav",
+    "duration_seconds": 24.920816326530613,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 37.95811518324608,
+    "event_dominated_fraction": 0.19607843137254902,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      37.95811518324608,
+      35.99476439790576,
+      34.947643979057595,
+      33.37696335078534
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.6485,
+    "bootstrap_score_intervals": [
+      [
+        26.95680628272251,
+        49.47643979057591
+      ],
+      [
+        25.647905759162306,
+        47.64397905759162
+      ],
+      [
+        25.13089005235602,
+        46.07329842931937
+      ],
+      [
+        24.86910994764398,
+        43.97905759162304
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_089",
+    "source": "others\\crowd-audio\\label_1\\0003504_people_talking_at_bar.wav",
+    "filename": "0003504_people_talking_at_bar.wav",
+    "duration_seconds": 14.789659863945579,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 60.99476439790577,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      60.99476439790577,
+      63.481675392670155,
+      65.31413612565444,
+      66.8848167539267
+    ],
+    "gain_labels": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "temporal_stability_fraction": 0.223,
+    "bootstrap_score_intervals": [
+      [
+        52.35602094240838,
+        68.32460732984293
+      ],
+      [
+        54.45026178010471,
+        69.10994764397907
+      ],
+      [
+        54.9738219895288,
+        69.89528795811518
+      ],
+      [
+        58.63874345549738,
+        70.6806282722513
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_095",
+    "source": "others\\crowd-audio\\label_1\\0004116_cyclonesbaseballgamegeneralcrowdnoisefaintannouncements.wav",
+    "filename": "0004116_cyclonesbaseballgamegeneralcrowdnoisefaintannouncements.wav",
+    "duration_seconds": 19.278367346938776,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 63.61256544502618,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      63.61256544502618,
+      63.481675392670155,
+      62.95811518324608,
+      61.9109947643979
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.9385,
+    "bootstrap_score_intervals": [
+      [
+        60.72643979057592,
+        65.44502617801047
+      ],
+      [
+        60.20942408376963,
+        65.18324607329843
+      ],
+      [
+        59.68586387434556,
+        64.65968586387434
+      ],
+      [
+        58.37696335078534,
+        63.87434554973822
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_097",
+    "source": "others\\crowd-audio\\label_1\\0004419_Crowd_noise_at_parade.wav",
+    "filename": "0004419_Crowd_noise_at_parade.wav",
+    "duration_seconds": 7.571950113378685,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 67.01570680628272,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      67.01570680628272,
+      66.36125654450262,
+      64.26701570680629,
+      61.12565445026178
+    ],
+    "gain_labels": [
+      2,
+      2,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.0325,
+    "bootstrap_score_intervals": [
+      [
+        59.16230366492147,
+        70.68062827225131
+      ],
+      [
+        58.90052356020943,
+        70.41884816753927
+      ],
+      [
+        57.59162303664922,
+        69.3717277486911
+      ],
+      [
+        55.497382198952884,
+        64.92146596858639
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_104",
+    "source": "others\\crowd-audio\\label_1\\0005225_S13-05_Light_cafe_background_walla_could_be_party_some_cuts.wav",
+    "filename": "0005225_S13-05_Light_cafe_background_walla_could_be_party_some_cuts.wav",
+    "duration_seconds": 24.46480725623583,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 67.5392670157068,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      67.5392670157068,
+      69.24083769633508,
+      70.81151832460732,
+      72.12041884816753
+    ],
+    "gain_labels": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "temporal_stability_fraction": 0.6095,
+    "bootstrap_score_intervals": [
+      [
+        55.497382198952884,
+        77.22513089005236
+      ],
+      [
+        56.80628272251309,
+        77.74869109947645
+      ],
+      [
+        57.58507853403141,
+        78.01047120418849
+      ],
+      [
+        58.90052356020943,
+        78.53403141361257
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_106",
+    "source": "others\\crowd-audio\\label_1\\0005816_crowd_int_high_school_cafeteria_medium_seniors_busy_heavy_echo_light_electric_buzz.wav",
+    "filename": "0005816_crowd_int_high_school_cafeteria_medium_seniors_busy_heavy_echo_light_electric_buzz.wav",
+    "duration_seconds": 23.387619047619047,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 37.696335078534034,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      37.696335078534034,
+      37.04188481675392,
+      37.04188481675392,
+      36.78010471204188
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.688,
+    "bootstrap_score_intervals": [
+      [
+        33.7630890052356,
+        42.93193717277487
+      ],
+      [
+        33.50785340314136,
+        42.14659685863874
+      ],
+      [
+        33.239528795811516,
+        42.14659685863874
+      ],
+      [
+        31.93717277486911,
+        41.62303664921466
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_108",
+    "source": "others\\crowd-audio\\label_1\\0005939_AMBIENCE_MANIFESTATION_SANT_CELONI_APPLAUSE_PLAÇA_SANT_CELONI_.wav",
+    "filename": "0005939_AMBIENCE_MANIFESTATION_SANT_CELONI_APPLAUSE_PLAÇA_SANT_CELONI_.wav",
+    "duration_seconds": 21.864013605442178,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.9777777777777777,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_110",
+    "source": "others\\crowd-audio\\label_1\\0006449_CRWDWalla_Conference_Room_Walla_American_English_02_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "filename": "0006449_CRWDWalla_Conference_Room_Walla_American_English_02_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "duration_seconds": 23.68907029478458,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 62.82722513089005,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      62.82722513089005,
+      65.83769633507853,
+      67.14659685863874,
+      66.62303664921467
+    ],
+    "gain_labels": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "temporal_stability_fraction": 0.298,
+    "bootstrap_score_intervals": [
+      [
+        52.35602094240838,
+        71.98952879581152
+      ],
+      [
+        54.18848167539267,
+        74.08376963350786
+      ],
+      [
+        55.497382198952884,
+        75.13089005235602
+      ],
+      [
+        55.497382198952884,
+        74.86910994764398
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_112",
+    "source": "others\\crowd-audio\\label_1\\0006664_Medium-Sized_Crowd_Background_Noise.wav",
+    "filename": "0006664_Medium-Sized_Crowd_Background_Noise.wav",
+    "duration_seconds": 4.274467120181406,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_114",
+    "source": "others\\crowd-audio\\label_1\\0007416_crowd_int_large_theater_lobby_quebecois_voices4_Montreal_Canada.wav",
+    "filename": "0007416_crowd_int_large_theater_lobby_quebecois_voices4_Montreal_Canada.wav",
+    "duration_seconds": 19.35265306122449,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 61.78010471204188,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      61.78010471204188,
+      61.12565445026178,
+      62.69633507853403,
+      65.83769633507853
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "temporal_stability_fraction": 0.5125,
+    "bootstrap_score_intervals": [
+      [
+        50.0,
+        70.68062827225131
+      ],
+      [
+        49.476439790575924,
+        70.6806282722513
+      ],
+      [
+        50.0,
+        70.94240837696336
+      ],
+      [
+        52.611256544502616,
+        73.82198952879581
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_121",
+    "source": "others\\crowd-audio\\label_2\\0000098_applause_02.wav",
+    "filename": "0000098_applause_02.wav",
+    "duration_seconds": 8.130022675736962,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 1.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_123",
+    "source": "others\\crowd-audio\\label_2\\0000158_Boo_1_yousuck_.wav",
+    "filename": "0000158_Boo_1_yousuck_.wav",
+    "duration_seconds": 2.5193650793650795,
+    "initial_reasons": [
+      "too_short_under_5s",
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족",
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.6,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_124",
+    "source": "others\\crowd-audio\\label_2\\0000209_small_crowd_applause_16.wav",
+    "filename": "0000209_small_crowd_applause_16.wav",
+    "duration_seconds": 8.496643990929705,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.7058823529411765,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_127",
+    "source": "others\\crowd-audio\\label_2\\0000491_Gasp_2_with_wonder.wav",
+    "filename": "0000491_Gasp_2_with_wonder.wav",
+    "duration_seconds": 3.15,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.16666666666666666,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_130",
+    "source": "others\\crowd-audio\\label_2\\0000632_Approx_800_Clapping_2.wav",
+    "filename": "0000632_Approx_800_Clapping_2.wav",
+    "duration_seconds": 7.534875283446712,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8666666666666667,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_131",
+    "source": "others\\crowd-audio\\label_2\\0000639_VOC_220703-2034_FR_AsianScream.wav",
+    "filename": "0000639_VOC_220703-2034_FR_AsianScream.wav",
+    "duration_seconds": 4.267074829931973,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.25,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_133",
+    "source": "others\\crowd-audio\\label_2\\0000670_Applause_One.wav",
+    "filename": "0000670_Applause_One.wav",
+    "duration_seconds": 8.777142857142858,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8333333333333334,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_136",
+    "source": "others\\crowd-audio\\label_2\\0000963_01080_children_applause_34.wav",
+    "filename": "0000963_01080_children_applause_34.wav",
+    "duration_seconds": 10.624240362811792,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 62.04188481675392,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      62.04188481675392,
+      59.29319371727748,
+      57.460732984293195,
+      53.53403141361257
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.9415,
+    "bootstrap_score_intervals": [
+      [
+        54.712041884816756,
+        65.18324607329843
+      ],
+      [
+        52.617801047120416,
+        63.61256544502618
+      ],
+      [
+        51.04057591623037,
+        62.04188481675392
+      ],
+      [
+        47.382198952879584,
+        56.544502617801044
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_138",
+    "source": "others\\crowd-audio\\label_2\\0001012_Small_Crowd_Applause_1.wav",
+    "filename": "0001012_Small_Crowd_Applause_1.wav",
+    "duration_seconds": 7.841179138321996,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.625,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_139",
+    "source": "others\\crowd-audio\\label_2\\0001056_Applause.wav",
+    "filename": "0001056_Applause.wav",
+    "duration_seconds": 21.43750566893424,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 47.12041884816754,
+    "event_dominated_fraction": 0.09090909090909091,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      47.12041884816754,
+      44.633507853403145,
+      42.80104712041885,
+      37.82722513089005
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.355,
+    "bootstrap_score_intervals": [
+      [
+        21.465968586387437,
+        54.18848167539267
+      ],
+      [
+        20.94240837696335,
+        53.403141361256544
+      ],
+      [
+        20.680628272251308,
+        52.617801047120416
+      ],
+      [
+        19.888743455497384,
+        48.952879581151834
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_140",
+    "source": "others\\crowd-audio\\label_2\\0001115_applause_3_church.wav",
+    "filename": "0001115_applause_3_church.wav",
+    "duration_seconds": 10.5,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8571428571428571,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_141",
+    "source": "others\\crowd-audio\\label_2\\0001245_Crowd_small_Laugh_.wav",
+    "filename": "0001245_Crowd_small_Laugh_.wav",
+    "duration_seconds": 3.624013605442177,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_143",
+    "source": "others\\crowd-audio\\label_2\\0001368_Approx_800_Clapping_3.wav",
+    "filename": "0001368_Approx_800_Clapping_3.wav",
+    "duration_seconds": 11.671292517006803,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.9166666666666666,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_145",
+    "source": "others\\crowd-audio\\label_2\\0001378_Applause_15_seconds.wav",
+    "filename": "0001378_Applause_15_seconds.wav",
+    "duration_seconds": 15.5,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.875,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_146",
+    "source": "others\\crowd-audio\\label_2\\0001393_small_applause.wav",
+    "filename": "0001393_small_applause.wav",
+    "duration_seconds": 17.541814058956916,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8333333333333334,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_147",
+    "source": "others\\crowd-audio\\label_2\\0001427_Applause_2.wav",
+    "filename": "0001427_Applause_2.wav",
+    "duration_seconds": 6.066666666666666,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 37.95811518324608,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      37.95811518324608,
+      34.16230366492147,
+      29.973821989528798,
+      25.0
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.639,
+    "bootstrap_score_intervals": [
+      [
+        20.15706806282723,
+        42.40837696335078
+      ],
+      [
+        16.49214659685864,
+        41.09947643979058
+      ],
+      [
+        13.612565445026178,
+        39.52879581151832
+      ],
+      [
+        9.162303664921467,
+        35.86387434554974
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_148",
+    "source": "others\\crowd-audio\\label_2\\0001441_240615-14_FR_Applause_indoor.wav",
+    "filename": "0001441_240615-14_FR_Applause_indoor.wav",
+    "duration_seconds": 18.060090702947846,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.5945945945945946,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_150",
+    "source": "others\\crowd-audio\\label_2\\0001471_Crowd_Scared_People.wav",
+    "filename": "0001471_Crowd_Scared_People.wav",
+    "duration_seconds": 1.230657596371882,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_151",
+    "source": "others\\crowd-audio\\label_2\\0001489_Wow.wav",
+    "filename": "0001489_Wow.wav",
+    "duration_seconds": 2.302018140589569,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_152",
+    "source": "others\\crowd-audio\\label_2\\0001495_240615-12_Applause_indoor.wav",
+    "filename": "0001495_240615-12_Applause_indoor.wav",
+    "duration_seconds": 16.730317460317462,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8235294117647058,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_153",
+    "source": "others\\crowd-audio\\label_2\\0001602_Applause_03.wav",
+    "filename": "0001602_Applause_03.wav",
+    "duration_seconds": 8.673990929705216,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.5555555555555556,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_154",
+    "source": "others\\crowd-audio\\label_2\\0001618_The_sound_of_one_dude_clapping.wav",
+    "filename": "0001618_The_sound_of_one_dude_clapping.wav",
+    "duration_seconds": 3.8545124716553287,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_155",
+    "source": "others\\crowd-audio\\label_2\\0001656_Lachen_2.wav",
+    "filename": "0001656_Lachen_2.wav",
+    "duration_seconds": 3.006984126984127,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_156",
+    "source": "others\\crowd-audio\\label_2\\0001684_Applause_3.wav",
+    "filename": "0001684_Applause_3.wav",
+    "duration_seconds": 17.2,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_157",
+    "source": "others\\crowd-audio\\label_2\\0001697_Audience_Gasping.wav",
+    "filename": "0001697_Audience_Gasping.wav",
+    "duration_seconds": 3.944489795918367,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_158",
+    "source": "others\\crowd-audio\\label_2\\0001698_Clapping_hands.wav",
+    "filename": "0001698_Clapping_hands.wav",
+    "duration_seconds": 2.1330385487528343,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_159",
+    "source": "others\\crowd-audio\\label_2\\0001756_Concert_audience_applause_1.wav",
+    "filename": "0001756_Concert_audience_applause_1.wav",
+    "duration_seconds": 12.566507936507936,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.6923076923076923,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_161",
+    "source": "others\\crowd-audio\\label_2\\0001767_Concert_audience_applause_2.wav",
+    "filename": "0001767_Concert_audience_applause_2.wav",
+    "duration_seconds": 15.32312925170068,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8709677419354839,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_163",
+    "source": "others\\crowd-audio\\label_2\\0001788_clapping.wav",
+    "filename": "0001788_clapping.wav",
+    "duration_seconds": 17.0,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.7428571428571429,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_166",
+    "source": "others\\crowd-audio\\label_2\\0001930_raw_recital_applause.wav",
+    "filename": "0001930_raw_recital_applause.wav",
+    "duration_seconds": 9.613061224489796,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.6842105263157895,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_167",
+    "source": "others\\crowd-audio\\label_2\\0001936_240615-07_FR_Applause_indoor.wav",
+    "filename": "0001936_240615-07_FR_Applause_indoor.wav",
+    "duration_seconds": 12.246167800453515,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.76,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_168",
+    "source": "others\\crowd-audio\\label_2\\0001942_small_group_laugh_3.wav",
+    "filename": "0001942_small_group_laugh_3.wav",
+    "duration_seconds": 1.9148072562358276,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_169",
+    "source": "others\\crowd-audio\\label_2\\0001943_Gasp_4.wav",
+    "filename": "0001943_Gasp_4.wav",
+    "duration_seconds": 1.0333333333333334,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_174",
+    "source": "others\\crowd-audio\\label_2\\0002022_smallAudienceClapsYuhuu.wav",
+    "filename": "0002022_smallAudienceClapsYuhuu.wav",
+    "duration_seconds": 6.849659863945578,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.5714285714285714,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_175",
+    "source": "others\\crowd-audio\\label_2\\0002067_100_STUDENTS_CHEERING.wav",
+    "filename": "0002067_100_STUDENTS_CHEERING.wav",
+    "duration_seconds": 18.624331065759637,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 61.78010471204188,
+    "event_dominated_fraction": 0.39473684210526316,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      61.78010471204188,
+      61.12565445026178,
+      60.07853403141361,
+      58.50785340314136
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.8675,
+    "bootstrap_score_intervals": [
+      [
+        57.06806282722513,
+        66.2303664921466
+      ],
+      [
+        56.282722513089,
+        65.70680628272252
+      ],
+      [
+        55.22905759162303,
+        64.65968586387434
+      ],
+      [
+        52.879581151832454,
+        62.83376963350781
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_177",
+    "source": "others\\crowd-audio\\label_2\\0002086_applause_13sec_2.wav",
+    "filename": "0002086_applause_13sec_2.wav",
+    "duration_seconds": 13.163922902494331,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.7777777777777778,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_178",
+    "source": "others\\crowd-audio\\label_2\\0002087_Crowd_clapping.wav",
+    "filename": "0002087_Crowd_clapping.wav",
+    "duration_seconds": 5.308662131519275,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.9090909090909091,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_179",
+    "source": "others\\crowd-audio\\label_2\\0002105_SW_DHBP_Applause_3.wav",
+    "filename": "0002105_SW_DHBP_Applause_3.wav",
+    "duration_seconds": 19.54873015873016,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.525,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_181",
+    "source": "others\\crowd-audio\\label_2\\0002157_Ehh_Walla_.wav",
+    "filename": "0002157_Ehh_Walla_.wav",
+    "duration_seconds": 1.5115192743764172,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_182",
+    "source": "others\\crowd-audio\\label_2\\0002265_audience_applause.wav",
+    "filename": "0002265_audience_applause.wav",
+    "duration_seconds": 4.022857142857143,
+    "initial_reasons": [
+      "too_short_under_5s",
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족",
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.875,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_186",
+    "source": "others\\crowd-audio\\label_2\\0002376_220625-05_FR_Applause.wav",
+    "filename": "0002376_220625-05_FR_Applause.wav",
+    "duration_seconds": 14.04997732426304,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8275862068965517,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_187",
+    "source": "others\\crowd-audio\\label_2\\0002386_AN_concerte_hall-01.wav",
+    "filename": "0002386_AN_concerte_hall-01.wav",
+    "duration_seconds": 7.900997732426304,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.75,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_190",
+    "source": "others\\crowd-audio\\label_2\\0002497_well_done.wav",
+    "filename": "0002497_well_done.wav",
+    "duration_seconds": 11.894875283446712,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 62.30366492146597,
+    "event_dominated_fraction": 0.125,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      62.30366492146597,
+      61.910994764397905,
+      61.38743455497382,
+      60.86387434554974
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.8535,
+    "bootstrap_score_intervals": [
+      [
+        57.59162303664921,
+        66.2303664921466
+      ],
+      [
+        57.32984293193717,
+        65.70680628272252
+      ],
+      [
+        57.32984293193717,
+        65.18324607329843
+      ],
+      [
+        56.80628272251309,
+        64.13612565445025
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_191",
+    "source": "others\\crowd-audio\\label_2\\0002521_M_Short_approval_-_staggered_alt.wav",
+    "filename": "0002521_M_Short_approval_-_staggered_alt.wav",
+    "duration_seconds": 7.3750113378684805,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 61.78010471204188,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      61.78010471204188,
+      60.86387434554974,
+      61.12565445026178,
+      57.98429319371727
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.5405,
+    "bootstrap_score_intervals": [
+      [
+        29.044502617801047,
+        74.86910994764398
+      ],
+      [
+        31.9175392670157,
+        74.09031413612563
+      ],
+      [
+        34.29319371727749,
+        73.3049738219895
+      ],
+      [
+        32.460732984293195,
+        72.25130890052355
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_192",
+    "source": "others\\crowd-audio\\label_2\\0002523_S_Long_Applause_-_staggered2.wav",
+    "filename": "0002523_S_Long_Applause_-_staggered2.wav",
+    "duration_seconds": 13.37501133786848,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.5925925925925926,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_194",
+    "source": "others\\crowd-audio\\label_2\\0002535_R16-03-Audience_Laughing.wav",
+    "filename": "0002535_R16-03-Audience_Laughing.wav",
+    "duration_seconds": 9.969591836734693,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 64.39790575916231,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      64.39790575916231,
+      65.57591623036649,
+      67.14659685863874,
+      67.14659685863874
+    ],
+    "gain_labels": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "temporal_stability_fraction": 0.31,
+    "bootstrap_score_intervals": [
+      [
+        53.92670157068062,
+        70.94240837696336
+      ],
+      [
+        54.705497382198956,
+        73.29842931937172
+      ],
+      [
+        54.973821989528794,
+        74.60732984293195
+      ],
+      [
+        55.235602094240846,
+        74.60732984293193
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_197",
+    "source": "others\\crowd-audio\\label_2\\0002667_University_Indoor_crowd_auditorium_applause_7.wav",
+    "filename": "0002667_University_Indoor_crowd_auditorium_applause_7.wav",
+    "duration_seconds": 3.7133333333333334,
+    "initial_reasons": [
+      "too_short_under_5s",
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족",
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 1.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_198",
+    "source": "others\\crowd-audio\\label_2\\0002670_University_Indoor_crowd_auditorium_applause_3.wav",
+    "filename": "0002670_University_Indoor_crowd_auditorium_applause_3.wav",
+    "duration_seconds": 2.774671201814059,
+    "initial_reasons": [
+      "too_short_under_5s",
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족",
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 1.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_205",
+    "source": "others\\crowd-audio\\label_2\\0003417_Clapping_.wav",
+    "filename": "0003417_Clapping_.wav",
+    "duration_seconds": 7.046848072562359,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.7142857142857143,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_206",
+    "source": "others\\crowd-audio\\label_2\\0003536_Small_Crowd_Laughing.wav",
+    "filename": "0003536_Small_Crowd_Laughing.wav",
+    "duration_seconds": 4.566666666666666,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_207",
+    "source": "others\\crowd-audio\\label_2\\0003660_CRWDReac_Crowd_Gasping_In_Surprise_Voiced_02_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "filename": "0003660_CRWDReac_Crowd_Gasping_In_Surprise_Voiced_02_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "duration_seconds": 4.46453514739229,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_209",
+    "source": "others\\crowd-audio\\label_2\\0004269_Sighs2_ses1.wav",
+    "filename": "0004269_Sighs2_ses1.wav",
+    "duration_seconds": 1.7526984126984126,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_211",
+    "source": "others\\crowd-audio\\label_2\\0004285_applause_applaud_clap.wav",
+    "filename": "0004285_applause_applaud_clap.wav",
+    "duration_seconds": 7.987664399092971,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 41.8848167539267,
+    "event_dominated_fraction": 0.25,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      41.8848167539267,
+      40.70680628272251,
+      40.70680628272251,
+      38.87434554973822
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.4465,
+    "bootstrap_score_intervals": [
+      [
+        29.574607329842934,
+        45.811518324607334
+      ],
+      [
+        27.480366492146597,
+        45.54973821989529
+      ],
+      [
+        26.695026178010473,
+        45.54973821989529
+      ],
+      [
+        24.86910994764398,
+        45.287958115183244
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_213",
+    "source": "others\\crowd-audio\\label_2\\0004324_Cheerful_clapping_laughing_crowd_s_applause.wav",
+    "filename": "0004324_Cheerful_clapping_laughing_crowd_s_applause.wav",
+    "duration_seconds": 7.662675736961451,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.6,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_215",
+    "source": "others\\crowd-audio\\label_2\\0004432_00499_theatre_courtain_1.wav",
+    "filename": "0004432_00499_theatre_courtain_1.wav",
+    "duration_seconds": 13.0,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.5925925925925926,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_216",
+    "source": "others\\crowd-audio\\label_2\\0004491_Gasp_.wav",
+    "filename": "0004491_Gasp_.wav",
+    "duration_seconds": 1.5882766439909297,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_224",
+    "source": "others\\crowd-audio\\label_2\\0005333_croc-11.wav",
+    "filename": "0005333_croc-11.wav",
+    "duration_seconds": 9.090589569160997,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8888888888888888,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_225",
+    "source": "others\\crowd-audio\\label_2\\0005377_CrowdShout_1.wav",
+    "filename": "0005377_CrowdShout_1.wav",
+    "duration_seconds": 4.833333333333333,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_228",
+    "source": "others\\crowd-audio\\label_2\\0005641_CRWDReac_Crowd_Gasping_In_Surprise_Quick_02_ShaneVincent_GSC24_BIN-AmbeoVR.wav",
+    "filename": "0005641_CRWDReac_Crowd_Gasping_In_Surprise_Quick_02_ShaneVincent_GSC24_BIN-AmbeoVR.wav",
+    "duration_seconds": 2.3515419501133787,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_229",
+    "source": "others\\crowd-audio\\label_2\\0005651_CRWDApls_Loud_Applause_01_ShaneVincent_GSC24_BIN-AmbeoVR.wav",
+    "filename": "0005651_CRWDApls_Loud_Applause_01_ShaneVincent_GSC24_BIN-AmbeoVR.wav",
+    "duration_seconds": 11.312517006802722,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.9565217391304348,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_230",
+    "source": "others\\crowd-audio\\label_2\\0005664_CRWDReac_Crowd_Gasping_In_Surprise_Unvoiced_Short_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "filename": "0005664_CRWDReac_Crowd_Gasping_In_Surprise_Unvoiced_Short_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "duration_seconds": 1.8722222222222222,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_231",
+    "source": "others\\crowd-audio\\label_2\\0005666_CRWDReac_Crowd_Gasping_In_Surprise_Quick_04_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "filename": "0005666_CRWDReac_Crowd_Gasping_In_Surprise_Quick_04_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "duration_seconds": 2.4262585034013604,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_235",
+    "source": "others\\crowd-audio\\label_2\\0006477_croc-18.wav",
+    "filename": "0006477_croc-18.wav",
+    "duration_seconds": 14.500498866213153,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.9,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_236",
+    "source": "others\\crowd-audio\\label_2\\0006481_CRWDCheer_Short_Affirmative_Cheer_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "filename": "0006481_CRWDCheer_Short_Affirmative_Cheer_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "duration_seconds": 2.928798185941043,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_237",
+    "source": "others\\crowd-audio\\label_2\\0006486_CRWDCele_Large_Crowd_Unison_Surprise_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "filename": "0006486_CRWDCele_Large_Crowd_Unison_Surprise_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "duration_seconds": 3.782154195011338,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_238",
+    "source": "others\\crowd-audio\\label_2\\0006551_CRWDReac_Crowd_Gasping_In_Surprise_Quick_03_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "filename": "0006551_CRWDReac_Crowd_Gasping_In_Surprise_Quick_03_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "duration_seconds": 2.870498866213152,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_239",
+    "source": "others\\crowd-audio\\label_2\\0006605_CRWDLaff_Silly_Fake_Laugh_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "filename": "0006605_CRWDLaff_Silly_Fake_Laugh_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "duration_seconds": 4.079387755102041,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_240",
+    "source": "others\\crowd-audio\\label_2\\0006870_University_Indoor_crowd_auditorium_applause_1.wav",
+    "filename": "0006870_University_Indoor_crowd_auditorium_applause_1.wav",
+    "duration_seconds": 8.838684807256236,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.6111111111111112,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_241",
+    "source": "others\\crowd-audio\\label_2\\0006957_CRWDMisc_Group_Inhale_Mouth_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "filename": "0006957_CRWDMisc_Group_Inhale_Mouth_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "duration_seconds": 3.412108843537415,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_242",
+    "source": "others\\crowd-audio\\label_2\\0007005_CRWDMisc_Undefined_Crowd_Noises_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",
+    "filename": "0007005_CRWDMisc_Undefined_Crowd_Noises_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",
+    "duration_seconds": 9.83514739229025,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 50.26178010471204,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      50.26178010471204,
+      46.46596858638743,
+      42.01570680628272,
+      38.35078534031414
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.2385,
+    "bootstrap_score_intervals": [
+      [
+        38.21989528795812,
+        53.14136125654449
+      ],
+      [
+        34.28664921465969,
+        51.047120418848166
+      ],
+      [
+        31.413612565445025,
+        48.167539267015705
+      ],
+      [
+        29.31937172774869,
+        41.8848167539267
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_243",
+    "source": "others\\crowd-audio\\label_2\\0007013_CRWDLaff_Short_Polite_Laugh_01_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",
+    "filename": "0007013_CRWDLaff_Short_Polite_Laugh_01_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",
+    "duration_seconds": 3.2679818594104306,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_244",
+    "source": "others\\crowd-audio\\label_2\\0007015_CRWDLaff_Short_Genuine_Laugh_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",
+    "filename": "0007015_CRWDLaff_Short_Genuine_Laugh_ShaneVincent_GSC24_MSDEC-MKH435-Spirit.wav",
+    "duration_seconds": 2.650294784580499,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_245",
+    "source": "others\\crowd-audio\\label_2\\0007062_CRWDLaff_Short_Polite_Laugh_02_ShaneVincent_GSC24_FUMA-AmbeoVR.wav",
+    "filename": "0007062_CRWDLaff_Short_Polite_Laugh_02_ShaneVincent_GSC24_FUMA-AmbeoVR.wav",
+    "duration_seconds": 2.2075283446712017,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_246",
+    "source": "others\\crowd-audio\\label_2\\0007152_CRWDReac_Crowd_Gasping_In_Surprise_Scattered_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "filename": "0007152_CRWDReac_Crowd_Gasping_In_Surprise_Scattered_ShaneVincent_GSC24_XY-AKG214-96k.wav",
+    "duration_seconds": 2.0162358276643992,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_249",
+    "source": "others\\crowd-audio\\label_2\\0007536_snd_clebration.wav",
+    "filename": "0007536_snd_clebration.wav",
+    "duration_seconds": 4.899410430839002,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_251",
+    "source": "others\\crowd-audio\\label_2\\0007625_USG_Cris_2.wav",
+    "filename": "0007625_USG_Cris_2.wav",
+    "duration_seconds": 6.7581859410430845,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 69.3717277486911,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      69.3717277486911,
+      67.67015706806284,
+      65.57591623036649,
+      62.69633507853403
+    ],
+    "gain_labels": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "temporal_stability_fraction": 0.327,
+    "bootstrap_score_intervals": [
+      [
+        59.68586387434556,
+        74.86910994764398
+      ],
+      [
+        56.544502617801044,
+        72.51308900523561
+      ],
+      [
+        52.87958115183247,
+        71.2041884816754
+      ],
+      [
+        48.42277486910995,
+        70.94240837696336
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_254",
+    "source": "others\\crowd-audio\\label_2\\0008009_CRWDMisc_Soft_Then_Loud_Random_Crowd_Noises_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "filename": "0008009_CRWDMisc_Soft_Then_Loud_Random_Crowd_Noises_ShaneVincent_GSC24_SpacedOmni-MK012.wav",
+    "duration_seconds": 6.672335600907029,
+    "initial_reasons": [
+      "label_changes_with_minus_6db"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐"
+    ],
+    "initial_score": 45.81151832460733,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      45.81151832460733,
+      39.92146596858638,
+      35.99476439790576,
+      29.18848167539267
+    ],
+    "gain_labels": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.0,
+    "bootstrap_score_intervals": [
+      [
+        18.32460732984293,
+        52.617801047120416
+      ],
+      [
+        17.009162303664922,
+        51.047120418848166
+      ],
+      [
+        15.706806282722512,
+        47.90575916230366
+      ],
+      [
+        15.445026178010474,
+        36.12565445026178
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_256",
+    "source": "others\\crowd-audio\\label_2\\0008079_group_applause1.wav",
+    "filename": "0008079_group_applause1.wav",
+    "duration_seconds": 5.6492970521541945,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 40.05235602094241,
+    "event_dominated_fraction": 0.09090909090909091,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      40.05235602094241,
+      40.18324607329843,
+      40.70680628272251,
+      40.70680628272251
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.603,
+    "bootstrap_score_intervals": [
+      [
+        28.79581151832461,
+        41.36125654450262
+      ],
+      [
+        28.79581151832461,
+        41.36125654450262
+      ],
+      [
+        28.795811518324605,
+        41.36125654450262
+      ],
+      [
+        25.916230366492144,
+        41.62303664921466
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_257",
+    "source": "others\\crowd-audio\\label_2\\0008110_Kids_clapping_Plougras.wav",
+    "filename": "0008110_Kids_clapping_Plougras.wav",
+    "duration_seconds": 15.667210884353741,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 39.005235602094245,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      39.005235602094245,
+      38.35078534031414,
+      38.089005235602095,
+      35.20942408376963
+    ],
+    "gain_labels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "temporal_stability_fraction": 0.5875,
+    "bootstrap_score_intervals": [
+      [
+        29.319371727748695,
+        48.435863874345515
+      ],
+      [
+        29.05759162303665,
+        48.167539267015705
+      ],
+      [
+        29.05104712041885,
+        47.12696335078531
+      ],
+      [
+        26.17801047120419,
+        43.45549738219895
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_258",
+    "source": "others\\crowd-audio\\label_2\\0008128_A_Nova_Encore_Claps_Clap_Applause_Cheer_-_Nova_Sound.wav",
+    "filename": "0008128_A_Nova_Encore_Claps_Clap_Applause_Cheer_-_Nova_Sound.wav",
+    "duration_seconds": 4.384671201814059,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_260",
+    "source": "others\\crowd-audio\\label_2\\0008169_Suspense_ending_in_cheers.wav",
+    "filename": "0008169_Suspense_ending_in_cheers.wav",
+    "duration_seconds": 5.970430839002267,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 40.31413612565446,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      40.31413612565446,
+      39.13612565445026,
+      39.13612565445026,
+      42.27748691099477
+    ],
+    "gain_labels": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "temporal_stability_fraction": 0.476,
+    "bootstrap_score_intervals": [
+      [
+        30.104712041884817,
+        47.64397905759162
+      ],
+      [
+        29.581151832460733,
+        47.12041884816754
+      ],
+      [
+        29.84293193717278,
+        47.12041884816754
+      ],
+      [
+        32.72251308900523,
+        48.69109947643979
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_261",
+    "source": "others\\crowd-audio\\label_2\\0008258_Applause_2.wav",
+    "filename": "0008258_Applause_2.wav",
+    "duration_seconds": 8.073015873015873,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.8125,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_262",
+    "source": "others\\crowd-audio\\label_2\\0008316_opening_applause.wav",
+    "filename": "0008316_opening_applause.wav",
+    "duration_seconds": 15.801179138321995,
+    "initial_reasons": [
+      "label_changes_with_minus_6db",
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "신호 진폭을 절반으로 줄이면 상대 등급이 달라짐",
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 42.14659685863874,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      42.14659685863874,
+      41.753926701570684,
+      39.92146596858639,
+      37.303664921465966
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "temporal_stability_fraction": 0.331,
+    "bootstrap_score_intervals": [
+      [
+        31.93717277486911,
+        52.35602094240838
+      ],
+      [
+        31.413612565445025,
+        51.57068062827226
+      ],
+      [
+        31.151832460732987,
+        49.21465968586388
+      ],
+      [
+        29.84293193717277,
+        44.24083769633508
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "gain_instability",
+    "review_result_ko": "추가 음량 조건에서도 등급이 달라져 보류 유지"
+  },
+  {
+    "id": "audio_263",
+    "source": "others\\crowd-audio\\label_2\\0008321_Applause_3.wav",
+    "filename": "0008321_Applause_3.wav",
+    "duration_seconds": 12.0,
+    "initial_reasons": [
+      "event_dominated"
+    ],
+    "initial_reasons_ko": [
+      "박수·환호·음악·고함·바람 등의 모델 점수가 군중음보다 우세한 프레임이 절반 이상"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.9166666666666666,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_264",
+    "source": "others\\crowd-audio\\label_2\\0008355_clap.wav",
+    "filename": "0008355_clap.wav",
+    "duration_seconds": 0.2873469387755102,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_265",
+    "source": "others\\crowd-audio\\label_2\\0008579_Cheers.wav",
+    "filename": "0008579_Cheers.wav",
+    "duration_seconds": 4.682040816326531,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.1111111111111111,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_267",
+    "source": "others\\crowd-audio\\label_2\\0008876_YEAHclaps.wav",
+    "filename": "0008876_YEAHclaps.wav",
+    "duration_seconds": 5.224489795918367,
+    "initial_reasons": [
+      "within_3_points_of_boundary"
+    ],
+    "initial_reasons_ko": [
+      "상대 점수가 등급 경계에서 3점 이내"
+    ],
+    "initial_score": 62.56544502617801,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "gains_db": [
+      0.0,
+      -1.5,
+      -3.0,
+      -6.020599913279624
+    ],
+    "scores": [
+      62.56544502617801,
+      62.17277486910995,
+      61.64921465968587,
+      58.50785340314136
+    ],
+    "gain_labels": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "temporal_stability_fraction": 0.876,
+    "bootstrap_score_intervals": [
+      [
+        54.18848167539267,
+        65.96858638743454
+      ],
+      [
+        54.18193717277487,
+        65.70680628272252
+      ],
+      [
+        53.403141361256544,
+        64.92146596858639
+      ],
+      [
+        51.57068062827226,
+        62.565445026178004
+      ]
+    ],
+    "bootstrap_repetitions": 2000,
+    "bootstrap_block_frames": 4,
+    "review_result": "temporal_instability",
+    "review_result_ko": "구간별 변동을 반영하면 경계를 넘는 경우가 있어 보류 유지"
+  },
+  {
+    "id": "audio_268",
+    "source": "others\\crowd-audio\\label_2\\0009675_Crowd-ahh_2.wav",
+    "filename": "0009675_Crowd-ahh_2.wav",
+    "duration_seconds": 3.5187074829931975,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.14285714285714285,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  },
+  {
+    "id": "audio_269",
+    "source": "others\\crowd-audio\\label_2\\0010430_two_a.wav",
+    "filename": "0010430_two_a.wav",
+    "duration_seconds": 0.7812698412698412,
+    "initial_reasons": [
+      "too_short_under_5s"
+    ],
+    "initial_reasons_ko": [
+      "5초 미만으로 지속성 판단에 필요한 길이 부족"
+    ],
+    "initial_score": null,
+    "event_dominated_fraction": 0.0,
+    "promoted_label": null,
+    "human_verified": false,
+    "review_result": "length_or_interference_still_unresolved",
+    "review_result_ko": "길이·방해음 문제를 해소할 추가 자료가 없어 보류 유지"
+  }
+]

@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>캠퍼스 보행로 그리기</title>
+  <style>
+    :root {
+      font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif;
+      color: #172736;
+      background: #edf2f6;
+      --walk: #00796c;
+      --stairs: #bc5215;
+      --entrance: #6743a5;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; }
+    header, .toolbar, footer { background: #fff; }
+    header, footer { padding: 14px clamp(14px, 3vw, 36px); }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid #e0e8ef; }
+    h1 { font-size: clamp(1.2rem, 3vw, 1.55rem); margin: 0; letter-spacing: -.045em; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center;
+      padding: 9px clamp(14px, 3vw, 36px); border-bottom: 1px solid #d6e1e9;
+    }
+    .group { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+    button {
+      appearance: none; background: #fff; color: #253b4b; padding: 7px 10px; min-height: 35px;
+      font: inherit; font-size: .875rem; font-weight: 650; border: 1px solid #d6e1e9;
+      border-radius: 7px; white-space: nowrap; cursor: pointer;
+    }
+    button:hover:not(:disabled) { background: #edf3f7; }
+    button[aria-pressed="true"] { background: #e6f2f4; border-color: #719ba1; color: #103f46; }
+    button:focus-visible, input:focus-visible { outline: 2px solid #136e99; outline-offset: 2px; }
+    button:disabled { opacity: .45; cursor: default; }
+    #save { border-color: #164b53; color: white; background: #164b53; padding-inline: 17px; }
+    #save:hover:not(:disabled) { background: #216670; }
+    .sample { display: inline-block; vertical-align: middle; width: 16px; margin-right: 6px; border-top: 3px solid var(--walk); }
+    .sample.stairs { border-top: 3px dashed var(--stairs); }
+    .sample.entrance { border-color: var(--entrance); }
+    label { color: #344f63; font-size: .875rem; white-space: nowrap; }
+    input { vertical-align: middle; accent-color: #164b53; }
+    #building { padding: 6px 8px; border: 1px solid #b8cad7; border-radius: 6px; max-width: 14em; font: inherit; }
+    .stage { position: relative; flex: 1; min-height: 320px; }
+    #map { position: absolute; width: 100%; height: 100%; display: block; cursor: crosshair; touch-action: none; }
+    #map[data-tool="select"] { cursor: crosshair; }
+    #map[data-tool="pan"] { cursor: grab; }
+    #map.is-dragging { cursor: grabbing; }
+    #map image { pointer-events: none; }
+    #atlas-layer { pointer-events: none; }
+    .atlas-paper { fill: #f3ecdb; }
+    .atlas-area--campus { fill: #e5e7d4; stroke: #c6c9ae; stroke-width: 2; }
+    .atlas-area--field { fill: #c2d2a6; stroke: #f9f6e3; stroke-width: 5; }
+    .atlas-area--court { fill: #a8bd94; stroke: #f9f6e3; stroke-width: 3; }
+    .atlas-area--lawn { fill: #ccd6b5; }
+    .atlas-building { fill: #e4ccaa; stroke: #98775e; stroke-width: 2.4; stroke-linejoin: round; }
+    .atlas-building--residence { fill: #d7c7de; stroke: #867494; }
+    .atlas-building--support { fill: #ead7b6; stroke: #a1835c; }
+    .atlas-building--sports { fill: #c8d5d9; stroke: #6a8790; }
+    .atlas-building--landmark { fill: #d8aaa0; stroke: #9f655c; }
+    .atlas-water { fill: none; stroke: #91bdc3; stroke-width: 4; }
+    .atlas-map-label {
+      fill: #292b3f; stroke: #fbf5e7; stroke-width: 3px; paint-order: stroke;
+      stroke-linejoin: round; font-size: 23px; font-weight: 750;
+      text-anchor: middle; dominant-baseline: central;
+    }
+    .line { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; pointer-events: none; }
+    .underlay { stroke: white; stroke-width: 7px; }
+    .walk { stroke: var(--walk); stroke-width: 3.5px; }
+    .stairs.line { stroke: var(--stairs); stroke-width: 4px; stroke-dasharray: 7 4; }
+    .entrance.line { stroke: var(--entrance); stroke-width: 3.5px; }
+    .reference { stroke: #42607e; stroke-width: 2px; stroke-dasharray: 5 4; opacity: .65; }
+    .hit { stroke: transparent; stroke-width: 16px; }
+    #map[data-tool="select"] .hit { pointer-events: stroke; cursor: pointer; }
+    .erase-preview { stroke: #c63e34; stroke-width: 6px; opacity: .65; }
+    .erase-selected { stroke: #b52e25; stroke-width: 7px; }
+    .erase-box {
+      fill: #c63e341a; stroke: #b52e25; stroke-width: 1.5px; stroke-dasharray: 5 4;
+      vector-effect: non-scaling-stroke; pointer-events: none;
+    }
+    .vertex { fill: #fff; stroke: #173b4d; stroke-width: 2px; vector-effect: non-scaling-stroke; pointer-events: none; }
+    .door { fill: var(--entrance); stroke: white; }
+    .anchor { stroke: #42607e; }
+    .detached { stroke: #b52e25; }
+    .snap { stroke: #036850; stroke-width: 3px; }
+    .cursor-line { opacity: .6; }
+    .zoom {
+      position: absolute; right: 12px; bottom: 12px; display: flex; gap: 3px;
+      background: white; padding: 4px; border: 1px solid #d6e1e9; border-radius: 9px;
+      box-shadow: 0 2px 8px #263b5220;
+    }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; border-top: 1px solid #d6e1e9; font-size: .875rem; }
+    #status { color: #365367; }
+    #status.error { color: #a33521; }
+    @media (max-width: 600px) {
+      header, footer { padding-block: 9px; }
+      .toolbar { gap: 5px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>캠퍼스 보행로 그리기</h1>
+    <button type="button" id="save">JSON 저장</button>
+  </header>
+  <div class="toolbar" aria-label="지도 편집 도구">
+    <div class="group" role="group" aria-label="편집 모드">
+      <button type="button" data-tool="walk" aria-pressed="true"><span class="sample"></span>일반길</button>
+      <button type="button" data-tool="stairs" aria-pressed="false"><span class="sample stairs"></span>계단</button>
+      <button type="button" data-tool="entrance" aria-pressed="false"><span class="sample entrance"></span>건물 입구</button>
+      <button type="button" data-tool="select" aria-pressed="false">길 지우기</button>
+      <button type="button" data-tool="pan" aria-pressed="false">지도 이동</button>
+    </div>
+    <div class="group">
+      <button type="button" id="finish" disabled>선 완료</button>
+      <button type="button" id="undo" disabled>되돌리기</button>
+      <button type="button" id="remove" disabled>선택한 구간 삭제</button>
+    </div>
+    <label id="reference-label" hidden title="첨부 지도에 맞춘 대략적인 위치입니다.">
+      <input type="checkbox" id="reference-toggle" checked> 기존 보행망 연결
+    </label>
+    <label id="atlas-label" hidden><input type="checkbox" id="atlas-toggle"> 테마 지도</label>
+    <label id="building-field" hidden>건물 이름
+      <input id="building" type="text" maxlength="80" list="buildings" autocomplete="off" placeholder="예: 백석홀">
+      <datalist id="buildings">
+        <option value="백석홀"><option value="본부동"><option value="진리관"><option value="지혜관">
+        <option value="목양관"><option value="학생복지관"><option value="백석학술정보관">
+        <option value="체육관"><option value="조형관"><option value="예술대학동">
+        <option value="음악관"><option value="인성관"><option value="자유관"><option value="스포츠센터">
+      </datalist>
+    </label>
+  </div>
+  <main class="stage" aria-label="지도 작업 영역">
+    <svg id="map" viewBox="0 0 1726 1388" data-tool="walk" aria-label="백석대학교 캠퍼스 지도">
+      <image id="source-map" href="./map.png" width="1726" height="1388"></image>
+      <g id="atlas-layer" visibility="hidden"></g>
+      <g id="reference" visibility="hidden"></g>
+      <g id="paths"></g>
+      <g id="erase"></g>
+      <g id="draft"></g>
+      <g id="cursor"></g>
+    </svg>
+    <div class="zoom" role="group" aria-label="지도 확대 및 축소">
+      <button type="button" id="zoom-out" aria-label="축소">−</button>
+      <button type="button" id="zoom-in" aria-label="확대">+</button>
+      <button type="button" id="fit">전체 보기</button>
+    </div>
+  </main>
+  <footer>
+    <span id="hint">길을 따라 점을 찍고 <strong>선 완료</strong>를 누르세요. 기존 선에 가까이 가면 연결점이 표시됩니다.</span>
+    <span id="status" role="status"></span>
+  </footer>
+  <script>
+    const width = 1726
+    const height = 1388
+    const hosted = location.protocol !== 'file:'
+    const byId = (id) => document.getElementById(id)
+    const map = byId('map')
+    const svgNamespace = 'http://www.w3.org/2000/svg'
+    const toolButtons = [...document.querySelectorAll('button[data-tool]')]
+    const fullView = { x: 0, y: 0, width, height }
+    let view = { ...fullView }
+    let paths = []
+    let vertices = []
+    const referenceSegments = new Map()
+    let removedSegments = new Set()
+    let visibleSegments = []
+    let tool = 'walk'
+    let selection = []
+    let selectionDrag = null
+    let dragging = null
+    let ready = !hosted
+    let saving = false
+    const history = []
+
+    function element(tag, attrs) {
+      const node = document.createElementNS(svgNamespace, tag)
+      for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, value)
+      return node
+    }
+
+    function line(vertices, style) {
+      return element('polyline', {
+        points: vertices.map((point) => point.join(',')).join(' '),
+        class: `line ${style}`,
+      })
+    }
+
+    function marker([x, y], radius, style = '') {
+      const scale = map.getScreenCTM()?.a || 1
+      return element('circle', { cx: x, cy: y, r: radius / scale, class: `vertex ${style}` })
+    }
+
+    function prepareAtlas(data, toPixel) {
+      if (!data.mapLayout || !data.buildings?.length) return
+      const layer = byId('atlas-layer')
+      const polygon = ({ outline }, style) => element('polygon', {
+        class: style,
+        points: outline.map(toPixel).map((pixel) => pixel.join(',')).join(' '),
+      })
+      layer.replaceChildren(
+        element('rect', { class: 'atlas-paper', x: 0, y: 0, width, height }),
+        ...data.mapLayout.areas.map((area) => polygon(area, `atlas-area--${area.kind}`)),
+        ...data.mapLayout.waterways.map((points) => line(points.map(toPixel), 'atlas-water')),
+        ...data.buildings.map((building) => polygon(building, `atlas-building atlas-building--${building.kind}`)),
+      )
+      for (const { name, center, labelAt } of [...data.buildings, ...data.mapLayout.areas]) {
+        if (!name || !center) continue
+        const [x, y] = toPixel(labelAt ?? center)
+        const label = element('text', { x, y, class: 'atlas-map-label' })
+        label.textContent = name
+        layer.append(label)
+      }
+      for (const { name, aliases } of data.buildings) {
+        for (const value of [name, ...(aliases ?? [])]) {
+          if ([...byId('buildings').options].some((option) => option.value === value)) continue
+          const option = document.createElement('option')
+          option.value = value
+          byId('buildings').append(option)
+        }
+      }
+      byId('atlas-label').hidden = false
+      byId('atlas-toggle').addEventListener('change', ({ target }) => {
+        layer.setAttribute('visibility', target.checked ? 'visible' : 'hidden')
+        byId('source-map').setAttribute('visibility', target.checked ? 'hidden' : 'visible')
+      })
+    }
+
+    function status(message = '', error = false) {
+      const counts = { walk: 0, stairs: 0, entrance: 0 }
+      for (const { type } of paths) counts[type]++
+      const countsText = `일반길 ${counts.walk}개 · 계단 ${counts.stairs}개 · 입구 ${counts.entrance}개`
+      const removedText = removedSegments.size ? `기존 보행망 삭제 ${removedSegments.size}구간` : ''
+      byId('status').textContent = [countsText, removedText, message].filter(Boolean).join('  /  ')
+      byId('status').classList.toggle('error', error)
+    }
+
+    function updateButtons() {
+      byId('finish').disabled = vertices.length < 2
+      byId('undo').disabled = !vertices.length && !history.length
+      byId('remove').disabled = !selection.length
+      byId('save').disabled = !ready || saving
+    }
+
+    function renderPaths() {
+      const items = paths.map((path, i) => {
+        const group = element('g', { 'data-path': i })
+        group.append(line(path.points, 'underlay'), line(path.points, path.type))
+        for (const anchor of path.anchors ?? []) {
+          group.append(marker(path.points[anchor.pointIndex], 3.5, activeAnchor(anchor) ? 'anchor' : 'detached'))
+        }
+        if (path.type === 'entrance') group.append(marker(path.points[0], 5.5, 'door'))
+        group.append(line(path.points, 'hit'))
+        return group
+      })
+      byId('paths').replaceChildren(...items)
+      updateButtons()
+    }
+
+    function segmentKey([a, b]) {
+      return a < b ? `${a}:${b}` : `${b}:${a}`
+    }
+
+    function activeAnchor(anchor) {
+      if (!anchor || !removedSegments.has(segmentKey(anchor.nodes))) return anchor
+      const node = anchor.fraction === 0 ? anchor.nodes[0] : anchor.fraction === 1 ? anchor.nodes[1] : null
+      if (node === null) return null
+      const segment = visibleSegments.find(({ nodes }) => nodes.includes(node))
+      return segment ? { nodes: segment.nodes, fraction: segment.nodes.indexOf(node) } : null
+    }
+
+    function renderReference() {
+      visibleSegments = [...referenceSegments].filter(([key]) => !removedSegments.has(key)).map(([, segment]) => segment)
+      const d = visibleSegments.map(({ start, end }) => `M${start.join(',')}L${end.join(',')}`).join(' ')
+      byId('reference').replaceChildren(element('path', { d, class: 'line reference' }))
+    }
+
+    function renderErase(hover = null) {
+      const overlays = []
+      const box = selectionDrag?.box
+      const selected = box ? selectionDrag.targets : selection
+      if (box) {
+        const { min, max } = box
+        overlays.push(element('rect', {
+          class: 'erase-box', x: min[0], y: min[1], width: max[0] - min[0], height: max[1] - min[1],
+        }))
+      }
+      const highlights = selected.map((target) => [target, 'erase-selected'])
+      if (hover && !box) highlights.unshift([hover, 'erase-preview'])
+      for (const [target, style] of highlights) {
+        const segment = referenceSegments.get(target.segmentKey)
+        const points = segment ? [segment.start, segment.end] : paths[target.pathIndex]?.points
+        if (points) overlays.push(line(points, style))
+      }
+      byId('erase').replaceChildren(...overlays)
+    }
+
+    function renderDraft(hover = null) {
+      const draft = byId('draft')
+      draft.replaceChildren()
+      const points = vertices.map(({ point }) => point)
+      if (points.length >= 2) draft.append(line(points, 'underlay'), line(points, tool))
+      points.forEach((point, i) => draft.append(marker(point, i === 0 && tool === 'entrance' ? 5.5 : 3.5,
+        i === 0 && tool === 'entrance' ? 'door' : vertices[i].target ? 'anchor' : '')))
+      const cursor = byId('cursor')
+      cursor.replaceChildren()
+      if (!hover) return
+      if (points.length) cursor.append(line([points.at(-1), hover.point], `${tool} cursor-line`))
+      if (hover.target) cursor.append(marker(hover.point, 6, 'snap'))
+    }
+
+    // Insert a shared vertex when a new line joins the middle of a previously drawn line.
+    function joinDraftPaths() {
+      return paths.map((path, pathIndex) => {
+        const joins = vertices.filter(({ target }) => target?.pathIndex === pathIndex &&
+          target.fraction > 0 && target.fraction < 1)
+        if (!joins.length) return path
+        const points = []
+        const anchors = []
+        path.points.forEach((point, i) => {
+          const anchor = path.anchors?.find(({ pointIndex }) => pointIndex === i)
+          if (anchor) anchors.push({ ...anchor, pointIndex: points.length })
+          points.push(point)
+          for (const join of joins.filter(({ target }) => target.segmentIndex === i)
+            .sort((a, b) => a.target.fraction - b.target.fraction)) {
+            if (!samePoint(points.at(-1), join.point)) points.push(join.point)
+          }
+        })
+        return { ...path, points, ...(anchors.length ? { anchors } : {}) }
+      })
+    }
+
+    function finish() {
+      if (vertices.length < 2) return false
+      const building = byId('building').value.trim()
+      if (tool === 'entrance' && !building) {
+        status('입구를 표시한 건물 이름을 입력하세요.', true)
+        byId('building').focus()
+        return false
+      }
+      if (tool === 'entrance' && !vertices.at(-1).target) {
+        status('입구에서 나오는 선의 끝을 보행로에 붙이세요. 초록 원이 연결점입니다.', true)
+        return false
+      }
+      const path = { type: tool, points: vertices.map(({ point }) => point) }
+      if (tool === 'entrance') path.building = building
+      const anchors = vertices.flatMap(({ anchor }, pointIndex) => anchor
+        ? [{ pointIndex, nodes: anchor.nodes, fraction: anchor.fraction }] : [])
+      if (anchors.length) path.anchors = anchors
+      history.push({ paths, removedSegments })
+      paths = [...joinDraftPaths(), path]
+      vertices = []
+      renderPaths()
+      renderDraft()
+      status('저장되지 않은 변경사항')
+      return true
+    }
+
+    function setTool(next) {
+      if (tool === next) return
+      if (vertices.length >= 2 && !finish()) return
+      vertices = []
+      tool = next
+      selection = []
+      selectionDrag = null
+      map.dataset.tool = next
+      byId('building-field').hidden = tool !== 'entrance'
+      for (const button of toolButtons) button.setAttribute('aria-pressed', button.dataset.tool === next)
+      const hints = {
+        walk: '길을 따라 점을 찍으세요. 기존 선 근처의 초록 원을 클릭하면 이어집니다.',
+        stairs: '계단의 시작점과 끝점을 찍으세요. 초록 원에서 다른 길과 이어집니다.',
+        entrance: '건물 이름을 입력하고 문 위치부터 찍으세요. 마지막 점은 보행로에 붙이세요.',
+        select: '한 구간은 클릭하고 여러 구간은 박스로 드래그하세요. Shift를 누르고 드래그하면 기존 보행망만 선택됩니다.',
+        pan: '지도를 드래그해 이동하세요. 휠을 돌리면 확대하거나 축소할 수 있어요.',
+      }
+      byId('hint').textContent = hints[next]
+      renderPaths()
+      renderDraft()
+      renderErase()
+    }
+
+    function undo() {
+      if (selectionDrag) return
+      if (vertices.length) vertices.pop()
+      else if (history.length) {
+        const previous = history.pop()
+        paths = previous.paths
+        removedSegments = previous.removedSegments
+        selection = []
+      } else return
+      renderReference()
+      renderPaths()
+      renderDraft()
+      renderErase()
+      status('저장되지 않은 변경사항')
+    }
+
+    function removeSelection() {
+      if (!selection.length || selectionDrag) return
+      history.push({ paths, removedSegments })
+      const pathIndices = new Set()
+      const segments = []
+      for (const target of selection) {
+        if (target.segmentKey) segments.push(target.segmentKey)
+        else pathIndices.add(target.pathIndex)
+      }
+      if (pathIndices.size) paths = paths.filter((_, i) => !pathIndices.has(i))
+      if (segments.length) {
+        removedSegments = new Set([...removedSegments, ...segments])
+        renderReference()
+      }
+      const count = selection.length
+      selection = []
+      renderPaths()
+      renderErase()
+      status(`${count}개 구간을 삭제했어요. 저장되지 않은 변경사항`)
+    }
+
+    function applyView(next) {
+      const x = Math.max(0, Math.min(width - next.width, next.x))
+      const y = Math.max(0, Math.min(height - next.height, next.y))
+      view = { ...next, x, y }
+      map.setAttribute('viewBox', `${x} ${y} ${view.width} ${view.height}`)
+      byId('zoom-out').disabled = view.width >= width
+      byId('zoom-in').disabled = view.width <= width / 8
+      renderPaths()
+      renderDraft()
+    }
+
+    function mapPoint(event, clampToView = false) {
+      const matrix = map.getScreenCTM()
+      if (!matrix) return null
+      const { x, y } = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse())
+      if (clampToView) return [
+        Math.max(view.x, Math.min(view.x + view.width, x)),
+        Math.max(view.y, Math.min(view.y + view.height, y)),
+      ]
+      if (x < view.x || y < view.y || x > view.x + view.width || y > view.y + view.height) return null
+      return [x, y]
+    }
+
+    function zoom(factor, anchor = [view.x + view.width / 2, view.y + view.height / 2]) {
+      const nextWidth = Math.max(width / 8, Math.min(width, view.width * factor))
+      const ratio = nextWidth / view.width
+      applyView({
+        x: anchor[0] - (anchor[0] - view.x) * ratio,
+        y: anchor[1] - (anchor[1] - view.y) * ratio,
+        width: nextWidth,
+        height: view.height * ratio,
+      })
+    }
+
+    const samePoint = (a, b) => a?.[0] === b[0] && a?.[1] === b[1]
+
+    function segmentProjection(point, start, end) {
+      const dx = end[0] - start[0]
+      const dy = end[1] - start[1]
+      const lengthSquared = dx * dx + dy * dy
+      if (!lengthSquared) return null
+      const projection = ((point[0] - start[0]) * dx + (point[1] - start[1]) * dy) / lengthSquared
+      return { dx, dy, fraction: Math.max(0, Math.min(1, projection)), length: Math.sqrt(lengthSquared) }
+    }
+
+    function eraseTarget(event) {
+      const path = event.target.closest('[data-path]')
+      const drawn = path ? { pathIndex: Number(path.dataset.path) } : null
+      if (drawn && !event.shiftKey) return drawn
+      const point = mapPoint(event)
+      if (!point || !byId('reference-toggle').checked) return drawn
+      let nearest = null
+      let distance = Math.min(9 / map.getScreenCTM().a, 18)
+      for (const { start, end, nodes } of visibleSegments) {
+        const segment = segmentProjection(point, start, end)
+        if (!segment) continue
+        const { dx, dy, fraction } = segment
+        const gap = Math.hypot(point[0] - start[0] - dx * fraction, point[1] - start[1] - dy * fraction)
+        if (gap >= distance) continue
+        distance = gap
+        nearest = { segmentKey: segmentKey(nodes) }
+      }
+      return nearest ?? drawn
+    }
+
+    function segmentHitsBox(start, end, { min, max }) {
+      let from = 0
+      let to = 1
+      for (let axis = 0; axis < 2; axis++) {
+        const delta = end[axis] - start[axis]
+        if (!delta) {
+          if (start[axis] < min[axis] || start[axis] > max[axis]) return false
+          continue
+        }
+        const first = (min[axis] - start[axis]) / delta
+        const last = (max[axis] - start[axis]) / delta
+        from = Math.max(from, Math.min(first, last))
+        to = Math.min(to, Math.max(first, last))
+        if (from > to) return false
+      }
+      return true
+    }
+
+    function updateSelectionDrag(event) {
+      const gesture = selectionDrag
+      if (!gesture.box && Math.hypot(event.clientX - gesture.clientX, event.clientY - gesture.clientY) < 5) return
+      const end = mapPoint(event, true)
+      if (!end) return
+      const box = {
+        min: gesture.start.map((value, i) => Math.min(value, end[i])),
+        max: gesture.start.map((value, i) => Math.max(value, end[i])),
+      }
+      const targets = []
+      if (!gesture.referenceOnly) {
+        paths.forEach(({ points }, pathIndex) => {
+          if (points.some((point, i) => i > 0 && segmentHitsBox(points[i - 1], point, box))) {
+            targets.push({ pathIndex })
+          }
+        })
+      }
+      if (byId('reference-toggle').checked) {
+        for (const { start, end, nodes } of visibleSegments) {
+          if (segmentHitsBox(start, end, box)) targets.push({ segmentKey: segmentKey(nodes) })
+        }
+      }
+      gesture.box = box
+      gesture.targets = targets
+    }
+
+    function drawPoint(event) {
+      const point = mapPoint(event)
+      if (!point) return null
+      const free = { point: point.map((n) => Math.round(n * 10) / 10) }
+      // The first entrance point is the door itself, so it keeps the clicked position.
+      if ((tool === 'entrance' && !vertices.length) || event.altKey) return free
+      const scale = map.getScreenCTM().a
+      const snapRadius = Math.min(12 / scale, 24)
+      const endpointRadius = Math.min(5 / scale, 7)
+      let nearest = null
+      let distance = snapRadius
+      let snappedToEndpoint = false
+      function consider(start, end, segment) {
+        const projection = segmentProjection(point, start, end)
+        if (!projection) return
+        const { dx, dy, fraction: projected, length } = projection
+        const fraction = projected * length <= endpointRadius ? 0 :
+          (1 - projected) * length <= endpointRadius ? 1 : Number(projected.toFixed(8))
+        const candidate = fraction === 0 ? start : fraction === 1 ? end :
+          [start[0] + dx * fraction, start[1] + dy * fraction].map((n) => Math.round(n * 1000) / 1000)
+        if (candidate[0] < 0 || candidate[1] < 0 || candidate[0] > width || candidate[1] > height) return
+        const gap = Math.hypot(point[0] - candidate[0], point[1] - candidate[1])
+        const nearEndpoint = (fraction === 0 || fraction === 1) && gap <= endpointRadius
+        if (gap >= snapRadius || (snappedToEndpoint && !nearEndpoint) ||
+            (snappedToEndpoint === nearEndpoint && gap >= distance)) return
+        distance = gap
+        snappedToEndpoint = nearEndpoint
+        const inherited = segment.pathIndex !== undefined && (fraction === 0 || fraction === 1)
+          ? paths[segment.pathIndex].anchors?.find(({ pointIndex }) => pointIndex === segment.segmentIndex + fraction)
+          : null
+        nearest = {
+          point: candidate,
+          target: { ...segment, fraction },
+          anchor: activeAnchor(inherited) ?? (segment.nodes ? { nodes: segment.nodes, fraction } : null),
+        }
+      }
+      paths.forEach((path, pathIndex) => {
+        for (let i = 1; i < path.points.length; i++) {
+          consider(path.points[i - 1], path.points[i], { pathIndex, segmentIndex: i - 1 })
+        }
+      })
+      if (byId('reference-toggle').checked) {
+        for (const { start, end, nodes } of visibleSegments) consider(start, end, { nodes })
+      }
+      return nearest ?? free
+    }
+
+    async function save() {
+      if (!ready || saving) return
+      if (vertices.length === 1) return status('점을 하나 더 찍거나 되돌리기를 누르세요.', true)
+      if (vertices.length && !finish()) return
+      const body = JSON.stringify({
+        map: 'baekseok-campus-v1',
+        coordinateSpace: 'image-pixels',
+        width,
+        height,
+        paths,
+        removedSegments: [...removedSegments].map((key) => key.split(':').map(Number)),
+      })
+      if (!hosted) {
+        const link = document.createElement('a')
+        link.href = URL.createObjectURL(new Blob([body + '\n'], { type: 'application/json' }))
+        link.download = 'campus-walk-draft.json'
+        link.click()
+        setTimeout(() => URL.revokeObjectURL(link.href), 1000)
+        status('JSON 다운로드를 시작했어요.')
+        return
+      }
+      const savedPaths = paths
+      const savedRemovals = removedSegments
+      saving = true
+      updateButtons()
+      try {
+        const response = await fetch('/draft', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body,
+        })
+        if (!response.ok) throw new Error('Save failed')
+        status(savedPaths === paths && savedRemovals === removedSegments && !vertices.length
+          ? 'campus-walk-draft.json에 저장했어요.' : '저장 뒤 추가된 변경사항이 있어요.')
+      } catch {
+        status('저장하지 못했어요. 열린 페이지에서 다시 시도하세요.', true)
+      } finally {
+        saving = false
+        updateButtons()
+      }
+    }
+
+    for (const button of toolButtons) button.addEventListener('click', () => setTool(button.dataset.tool))
+    byId('finish').addEventListener('click', finish)
+    byId('undo').addEventListener('click', undo)
+    byId('remove').addEventListener('click', removeSelection)
+    byId('save').addEventListener('click', save)
+    byId('zoom-in').addEventListener('click', () => zoom(0.75))
+    byId('zoom-out').addEventListener('click', () => zoom(1 / 0.75))
+    byId('fit').addEventListener('click', () => applyView(fullView))
+    map.addEventListener('wheel', (event) => {
+      const anchor = mapPoint(event)
+      if (!anchor) return
+      event.preventDefault()
+      if (selectionDrag) return
+      zoom(event.deltaY < 0 ? 0.85 : 1 / 0.85, anchor)
+    }, { passive: false })
+    map.addEventListener('pointerdown', (event) => {
+      if (ready && tool === 'select' && event.button === 0 && !selectionDrag && !dragging) {
+        const start = mapPoint(event)
+        if (!start) return
+        event.preventDefault()
+        selectionDrag = {
+          pointerId: event.pointerId, start, clientX: event.clientX, clientY: event.clientY,
+          clickTarget: eraseTarget(event), referenceOnly: event.shiftKey, box: null,
+        }
+        map.setPointerCapture(event.pointerId)
+        return
+      }
+      if (selectionDrag || dragging) return
+      if (event.button !== 1 && (event.button !== 0 || tool !== 'pan')) return
+      event.preventDefault()
+      dragging = { pointerId: event.pointerId, clientX: event.clientX, clientY: event.clientY, view, scale: map.getScreenCTM().a }
+      map.setPointerCapture(event.pointerId)
+      map.classList.add('is-dragging')
+    })
+    map.addEventListener('pointermove', (event) => {
+      if (selectionDrag?.pointerId === event.pointerId) {
+        updateSelectionDrag(event)
+        renderErase()
+      } else if (dragging?.pointerId === event.pointerId) {
+        applyView({
+          ...dragging.view,
+          x: dragging.view.x - (event.clientX - dragging.clientX) / dragging.scale,
+          y: dragging.view.y - (event.clientY - dragging.clientY) / dragging.scale,
+        })
+      } else if (['walk', 'stairs', 'entrance'].includes(tool)) {
+        renderDraft(drawPoint(event))
+      } else if (tool === 'select' && !selectionDrag && !dragging) {
+        renderErase(eraseTarget(event))
+      }
+    })
+    map.addEventListener('pointerup', (event) => {
+      if (selectionDrag?.pointerId !== event.pointerId) return
+      updateSelectionDrag(event)
+      const { box, targets, clickTarget } = selectionDrag
+      selection = box ? targets : clickTarget ? [clickTarget] : []
+      selectionDrag = null
+      renderErase()
+      updateButtons()
+      const building = selection.length === 1 ? paths[selection[0].pathIndex]?.building : null
+      status(building ? `${building} 입구를 선택했어요.` :
+        selection.length ? `${selection.length}개 구간을 선택했어요.` : '')
+    })
+    map.addEventListener('lostpointercapture', (event) => {
+      if (selectionDrag?.pointerId === event.pointerId) {
+        selectionDrag = null
+        renderErase()
+      }
+      if (dragging?.pointerId === event.pointerId) {
+        dragging = null
+        map.classList.remove('is-dragging')
+      }
+    })
+    map.addEventListener('pointerleave', () => {
+      renderDraft()
+      renderErase()
+    })
+    map.addEventListener('click', (event) => {
+      if (!ready || tool === 'pan' || tool === 'select') return
+      const next = drawPoint(event)
+      if (!next || samePoint(vertices.at(-1)?.point, next.point)) return
+      vertices.push(next)
+      renderDraft()
+      updateButtons()
+      status(next.target ? '보행로에 연결했어요.' : '선을 그리고 있어요.')
+    })
+    document.addEventListener('keydown', (event) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'z' && !event.target.closest('input')) {
+        event.preventDefault()
+        undo()
+      } else if (event.key === 'Escape' && tool === 'select' && (selection.length || selectionDrag)) {
+        selection = []
+        selectionDrag = null
+        renderErase()
+        updateButtons()
+        status()
+      } else if (event.key === 'Escape' && vertices.length && !event.target.closest('input')) {
+        vertices = []
+        renderDraft()
+        updateButtons()
+        status('그리던 선을 취소했어요.')
+      } else if (event.key === 'Enter' && !event.target.closest('button, input')) {
+        finish()
+      } else if (event.key === 'Delete' && tool === 'select' && !event.target.closest('input')) {
+        removeSelection()
+      }
+    })
+
+    applyView(fullView)
+    updateButtons()
+    status()
+    if (hosted) {
+      status('저장된 선을 불러오는 중이에요.')
+      fetch('/draft').then((response) => {
+        if (!response.ok) throw new Error('Load failed')
+        return response.json()
+      }).then((data) => {
+        if (data.map !== 'baekseok-campus-v1' || !Array.isArray(data.paths)) throw new Error('Invalid draft')
+        paths = data.paths
+        removedSegments = new Set((data.removedSegments ?? []).map(segmentKey))
+        ready = true
+        renderReference()
+        renderPaths()
+        status(paths.length || removedSegments.size ? '저장된 편집 내용을 불러왔어요.' : '')
+      }).catch(() => status('저장된 파일을 읽을 수 없어요. 페이지를 새로고침해 주세요.', true))
+      fetch('/reference.json').then((response) => {
+        if (!response.ok) throw new Error('Load failed')
+        return response.json()
+      }).then((data) => {
+        const toPixel = ([lat, lng]) => [402 + (lng - 127.1825) * 170400, 839 - (lat - 36.83886) * 208500]
+        prepareAtlas(data, toPixel)
+        const pixels = data.points.map(toPixel)
+        for (const way of data.referenceWays ?? data.ways) {
+          for (let i = 1; i < way.length; i++) {
+            const nodes = [way[i - 1], way[i]]
+            if (nodes[0] === nodes[1]) continue
+            referenceSegments.set(segmentKey(nodes), { nodes, start: pixels[nodes[0]], end: pixels[nodes[1]] })
+          }
+        }
+        const layer = byId('reference')
+        renderReference()
+        renderPaths()
+        const toggle = byId('reference-toggle')
+        const updateReference = () => {
+          layer.setAttribute('visibility', toggle.checked ? 'visible' : 'hidden')
+          if (!toggle.checked && selection.some(({ segmentKey }) => segmentKey)) {
+            selection = selection.filter(({ segmentKey }) => !segmentKey)
+            renderErase()
+            updateButtons()
+          }
+        }
+        updateReference()
+        byId('reference-label').hidden = false
+        toggle.addEventListener('change', updateReference)
+      }).catch(() => {})
+    }
+  </script>
+</body>
+</html>

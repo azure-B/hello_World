@@ -1,0 +1,156 @@
+.demo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--color-primary, #2563eb) 6%, #fff);
+  border: 1px solid color-mix(in srgb, var(--color-primary, #2563eb) 14%, transparent);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+.demo-controls__field {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.demo-controls__label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-muted, #64748b);
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.demo-controls__date {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text, #0f172a);
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.demo-controls__time-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+}
+
+/*
+ * Tailwind CDN forms 플러그인·브라우저 기본 스타일보다 우선하도록
+ * .demo-controls 스코프 + appearance 리셋
+ */
+.demo-controls .demo-controls__time,
+.demo-controls .demo-controls__date-input,
+.demo-controls .demo-controls__select,
+.demo-controls .demo-controls__chip {
+  box-sizing: border-box;
+  height: 32px;
+  margin: 0;
+  border-radius: 8px;
+  border: 1px solid #d7dee8;
+  background-color: #fff;
+  background-image: none;
+  color: var(--color-text, #0f172a);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  box-shadow: none;
+  outline: none;
+  flex-shrink: 0;
+}
+
+.demo-controls .demo-controls__time,
+.demo-controls .demo-controls__date-input,
+.demo-controls .demo-controls__select {
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 0 10px;
+}
+
+.demo-controls .demo-controls__date-input {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 8.5rem;
+  max-width: 42%;
+  padding-inline: 8px 4px;
+  color-scheme: light;
+}
+
+.demo-controls .demo-controls__time {
+  /* 한국어 「오후 12:30」+ 시계 아이콘 */
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  padding-inline: 10px 6px;
+  color-scheme: light;
+}
+
+.demo-controls .demo-controls__time::-webkit-calendar-picker-indicator {
+  display: block;
+  margin: 0 0 0 4px;
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.demo-controls .demo-controls__select {
+  min-width: 9rem;
+  max-width: min(100%, 14rem);
+  flex: 1 1 auto;
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+.demo-controls .demo-controls__chip {
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-muted, #64748b);
+  cursor: pointer;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.demo-controls .demo-controls__chip.is-active {
+  border-color: color-mix(in srgb, var(--color-primary, #2563eb) 45%, #fff);
+  background-color: color-mix(in srgb, var(--color-primary, #2563eb) 12%, #fff);
+  color: var(--color-primary, #2563eb);
+}
+
+.demo-controls__field--gps {
+  flex: 1 1 100%;
+}
+
+@media (max-width: 480px) {
+  .demo-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .demo-controls__field {
+    width: 100%;
+  }
+}

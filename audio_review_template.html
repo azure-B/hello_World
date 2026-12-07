@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음성 혼잡도 검토 v1</title>
+<style>
+body{font:16px/1.65 system-ui,sans-serif;background:#f1f5f9;color:#172033;margin:0;padding:24px}main{max-width:860px;margin:auto;background:white;padding:28px;border-radius:16px}h1{font-size:25px;margin:0}button,input,select,textarea{font:inherit}button{padding:8px 14px;margin:5px 6px 5px 0;cursor:pointer}audio{width:100%;margin:15px 0}table{border-collapse:collapse;width:100%;margin:18px 0}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left}textarea{width:100%;box-sizing:border-box}#status{background:#eef2ff;padding:12px;border-radius:8px}.muted{color:#596577}.warn{color:#9a3412}fieldset{margin:18px 0;border:1px solid #cbd5e1}label{margin-right:10px}#result{font-weight:bold}input[type=checkbox]{width:21px;height:21px}
+</style><main>
+<h1>음성 혼잡도 검토 v1</h1>
+<p class="muted">기존 폴더 라벨을 숨긴 검토 화면입니다. 자동 청취·분류 결과가 아닙니다. 실제 인원수가 아닌 음성 기반 대리지표를 판정합니다.</p>
+<p id="status"></p>
+<label>검토자 <input id="reviewer" placeholder="이름 또는 식별자"></label>
+<label>대상 <select id="filter"><option value="full">5초 구간</option><option value="short">짧은 구간 (보류)</option><option value="all">전체</option></select></label>
+<p><button id="prev">이전</button><button id="next">다음</button><label>구간 선택 <select id="jump"></select></label></p>
+<h2 id="name"></h2><p id="duration"></p><audio id="player" controls preload="metadata"></audio>
+<p>각 1초의 절반 이상 여러 사람의 웅성거림이 들리면 <b>군중음</b>에 표시하세요. 목소리가 겹쳐 개별 대화를 따라가기 어려우면 <b>강한 겹침</b>도 표시하세요. 단일 화자·박수·음악의 크기만으로 판정하지 마세요.</p>
+<table><thead><tr><th>판단 항목</th><th>0–1초</th><th>1–2초</th><th>2–3초</th><th>3–4초</th><th>4–5초</th></tr></thead><tbody id="bins"></tbody></table>
+<p id="result"></p>
+<label>최종 판정 <select id="verdict"><option value="">보류</option><option value="0">0 · 한산</option><option value="1">1 · 보통</option><option value="2">2 · 많이 혼잡</option></select></label>
+<p><textarea id="note" rows="2" placeholder="판정 근거 또는 보류 사유 (음악, 방송, 왜곡, 경계 사례 등)"></textarea></p>
+<button id="save">이 구간 판정 저장</button><button id="apply">기준의 제안값 선택</button>
+<p class="warn" id="warning"></p>
+<fieldset><legend>검토 결과 보관</legend><p>이 화면은 원본이나 구간 파일을 이동하지 않습니다. 화면을 닫기 전에 JSON을 내보내세요. 중간 결과는 불러와 이어서 검토할 수 있습니다.</p><button id="export">판정 JSON 내보내기</button><label>이전 결과 불러오기 <input type="file" id="import" accept="application/json,.json"></label></fieldset>
+</main><script>
+'use strict';
+const data=__SEGMENTS__;
+const byId=new Map(data.map(r=>[r.id,r]));
+const answers={};let visible=[],index=0,dirty=false;
+const $=id=>document.getElementById(id);
+for(const [type,text] of [['crowd','군중음'],['overlap','강한 겹침']]){
+ const tr=document.createElement('tr');const title=document.createElement('th');title.textContent=text;tr.append(title);
+ for(let i=0;i<5;i++){const td=document.createElement('td'),c=document.createElement('input');c.type='checkbox';c.id=type+i;c.setAttribute('aria-label',text+' '+i+'~'+(i+1)+'초');td.append(c);tr.append(td)}$('bins').append(tr);
+}
+function values(type){return Array.from({length:5},(_,i)=>$(type+i).checked)}
+function proposal(){const c=values('crowd').filter(Boolean).length,o=values('overlap').filter(Boolean).length;return c<=1?0:o>=3?2:1}
+function calculate(){const r=visible[index];if(!r)return;const short=r.reason!=='needs_listening';$('result').textContent=short?'5초 미만: 기준 적용 보류':'기준의 제안값: '+proposal()+' (최종 저장 전 실제 청취 확인 필요)';}
+function counts(){const a=Object.values(answers);$('status').textContent=`전체 ${data.length}구간 / 검토 저장 ${a.length}구간 / 0: ${a.filter(r=>r.label===0).length}, 1: ${a.filter(r=>r.label===1).length}, 2: ${a.filter(r=>r.label===2).length}, 검토 후 보류: ${a.filter(r=>r.label===null).length}`;}
+function render(){const r=visible[index];if(!r)return;const a=answers[r.id],short=r.reason!=='needs_listening';$('name').textContent=r.id;$('duration').textContent=`${r.duration_seconds.toFixed(3)}초 · ${short?'짧은 구간: 보류 대상':'5초 검토 대상'} · ${a?'저장된 검토 있음':'미검토'}`;$('player').src=r.audio;$('jump').value=r.id;
+ for(const t of ['crowd','overlap'])for(let i=0;i<5;i++){const c=$(t+i);c.checked=!!a?.[t]?.[i];c.disabled=short}
+ $('verdict').value=a?.label===null||a?.label===undefined?'':String(a.label);for(const opt of $('verdict').options)if(opt.value!=='')opt.disabled=short;
+ $('apply').disabled=short;$('note').value=a?.note||'';$('prev').disabled=index===0;$('next').disabled=index===visible.length-1;$('warning').textContent='';calculate();counts();}
+function refilter(){visible=data.filter(r=>$('filter').value==='all'||($('filter').value==='full'?r.reason==='needs_listening':r.reason!=='needs_listening'));index=0;$('jump').replaceChildren(...visible.map(r=>{const o=document.createElement('option');o.value=r.id;o.textContent=r.id;return o}));render();}
+for(let i=0;i<5;i++){
+ $('crowd'+i).onchange=()=>{if(!$('crowd'+i).checked)$('overlap'+i).checked=false;calculate()};
+ $('overlap'+i).onchange=()=>{if($('overlap'+i).checked)$('crowd'+i).checked=true;calculate()};
+}
+$('filter').onchange=refilter;$('prev').onclick=()=>{if(index>0){index--;render()}};$('next').onclick=()=>{if(index<visible.length-1){index++;render()}};$('jump').onchange=()=>{index=visible.findIndex(r=>r.id===$('jump').value);render()};
+$('apply').onclick=()=>{$('verdict').value=String(proposal())};
+$('save').onclick=()=>{const r=visible[index],v=$('verdict').value;if(!$('reviewer').value.trim()){$('warning').textContent='검토자 식별자를 입력하세요.';return}if(v!==''&&Number(v)!==proposal()&&!$('note').value.trim()){$('warning').textContent='기준 제안값과 다른 판정은 근거를 적어주세요.';return}answers[r.id]={id:r.id,label:v===''?null:Number(v),crowd:values('crowd'),overlap:values('overlap'),note:$('note').value,reviewer:$('reviewer').value.trim(),reviewed_at:new Date().toISOString()};dirty=true;counts();$('warning').textContent='화면에 저장했습니다. 닫기 전 JSON을 내보내세요.'};
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify({rule_version:'audio_proxy_v1',exported_at:new Date().toISOString(),answers:Object.values(answers)},null,2)],{type:'application/json'});const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='audio-review-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);dirty=false};
+$('import').onchange=async()=>{try{const obj=JSON.parse(await $('import').files[0].text());if(obj.rule_version!=='audio_proxy_v1'||!Array.isArray(obj.answers))throw Error('판정 형식이 맞지 않습니다.');for(const a of obj.answers){const r=byId.get(a.id);if(!r||![null,0,1,2].includes(a.label)||!Array.isArray(a.crowd)||!Array.isArray(a.overlap)||a.crowd.length!==5||a.overlap.length!==5||![...a.crowd,...a.overlap].every(v=>typeof v==='boolean')||(r.reason!=='needs_listening'&&a.label!==null))throw Error('유효하지 않은 판정이 있습니다.')}for(const a of obj.answers)answers[a.id]=a;dirty=true;render()}catch(e){$('warning').textContent='불러오기 실패: '+e.message}};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});refilter();
+</script></html>

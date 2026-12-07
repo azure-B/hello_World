@@ -1,0 +1,46 @@
+.dashboard-page {
+  display: flex;
+  width: min(100%, var(--content-width));
+  min-height: calc(100dvh - var(--header-height));
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 14px 24px;
+  margin: 0 auto;
+}
+
+.student-greeting {
+  padding: 2px 2px 1px;
+}
+
+.student-greeting h1,
+.student-greeting p {
+  margin: 0;
+}
+
+.student-greeting h1 {
+  font-size: var(--font-size-page-title, 19px);
+  font-weight: var(--font-weight-extrabold, 800);
+  line-height: 1.45;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+
+.student-greeting h1 strong {
+  color: var(--color-primary);
+}
+
+.student-greeting p {
+  margin-top: 1px;
+  font-size: var(--font-size-subtext, 11px);
+  color: var(--color-muted);
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+
+@media (min-width: 720px) {
+  .dashboard-page {
+    padding-top: 22px;
+    padding-bottom: 32px;
+  }
+}

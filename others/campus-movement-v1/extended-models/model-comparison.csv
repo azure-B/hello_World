@@ -1,0 +1,13 @@
+﻿model,test_observations,mae_min,rmse_min
+median_quantile,288,0.9427,1.3265
+gradient_boosting_absolute,288,0.9497,1.3265
+route_median,288,0.9531,1.3212
+bayesian_linear,288,0.9601,1.2643
+extra_trees,288,0.9602,1.2643
+decision_tree,288,0.9602,1.2643
+linear_regression,288,0.9602,1.2643
+gradient_boosting_squared,288,0.9602,1.2643
+random_forest,288,0.9608,1.2650
+huber,288,0.9705,1.2740
+svr_rbf,288,0.9726,1.3097
+knn_regression,288,0.9737,1.2907

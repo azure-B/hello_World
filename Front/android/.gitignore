@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+build/
+local.properties
+.tmp-web/
+app/build/
+*.iml
+*.jks
+*.keystore

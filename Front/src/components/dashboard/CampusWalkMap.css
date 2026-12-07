@@ -1,0 +1,191 @@
+.campus-walk {
+  --atlas-ink: var(--color-text);
+  --atlas-route: var(--color-primary);
+  --atlas-walk: color-mix(in srgb, var(--color-muted) 68%, var(--color-border));
+  --atlas-door: var(--color-success);
+}
+
+.campus-walk__controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+.campus-walk__controls label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  color: var(--color-muted);
+  font-size: var(--font-size-subtext);
+  font-weight: 700;
+}
+.campus-walk__controls select {
+  width: 100%;
+  min-width: 0;
+  height: 36px;
+  padding: 0 24px 0 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--font-size-body);
+  text-overflow: ellipsis;
+}
+.campus-walk__status { color: var(--color-muted); font-size: var(--font-size-subtext); }
+.campus-walk__status p { margin: 6px 0 0; }
+.campus-walk__trip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 8px;
+  padding: 9px 10px;
+  border-radius: var(--radius-control);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+  font-size: var(--font-size-body);
+}
+.campus-walk__trip span { font-weight: 600; }
+
+.campus-atlas { container-type: inline-size; margin: 10px 0 0; }
+.campus-atlas__stage {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface-subtle);
+}
+.campus-atlas__stage svg {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.18;
+  max-height: 680px;
+  user-select: none;
+}
+.campus-atlas__stage svg.is-zoomed { cursor: grab; touch-action: none; }
+.campus-atlas__stage svg.is-zoomed:active,
+.campus-atlas__stage svg.is-zoomed:active .campus-atlas__building { cursor: grabbing; }
+.campus-atlas__stage svg:focus-visible { outline-offset: -3px; }
+
+.campus-atlas__land--campus { fill: var(--color-bg); stroke: var(--color-border); stroke-width: 1.2; }
+.campus-atlas__land--field, .campus-atlas__land--court, .campus-atlas__land--lawn {
+  fill: color-mix(in srgb, var(--color-success) 16%, var(--color-surface));
+  stroke: var(--color-surface);
+  stroke-width: 2;
+}
+.campus-atlas__land--court { fill: color-mix(in srgb, var(--color-success) 28%, var(--color-surface)); }
+.campus-atlas__water { fill: none; stroke: color-mix(in srgb, var(--color-primary) 32%, var(--color-surface)); stroke-width: 4; }
+.campus-atlas__way, .campus-atlas__route {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.campus-atlas__way { stroke: var(--atlas-walk); stroke-width: 2; opacity: 0.78; }
+
+.campus-atlas__building {
+  --building-roof: color-mix(in srgb, var(--color-muted) 18%, var(--color-surface));
+  --building-line: var(--atlas-walk);
+  cursor: pointer;
+  outline: none;
+}
+.campus-atlas__building:hover, .campus-atlas__building:focus-visible {
+  --building-line: var(--color-primary);
+}
+.campus-atlas__building.is-destination {
+  --building-roof: color-mix(in srgb, var(--color-primary) 25%, var(--color-surface));
+  --building-line: var(--color-primary);
+}
+.campus-atlas__building polygon, .campus-atlas__place {
+  fill: var(--building-roof);
+  stroke: var(--building-line);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+.campus-atlas__building.is-destination polygon,
+.campus-atlas__building:focus-visible polygon { stroke-width: 2.5; }
+.campus-atlas__building text, .campus-atlas__area-label {
+  fill: var(--atlas-ink);
+  stroke: var(--color-bg);
+  stroke-width: 1.9;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+.campus-atlas__area-label { fill: var(--color-muted); font-size: 11px; font-weight: 650; }
+@container (max-width: 480px) {
+  .campus-atlas__building text { font-size: 18px; }
+  .campus-atlas__area-label { font-size: 15px; }
+}
+.campus-atlas__route-halo { stroke: var(--color-surface); stroke-width: 9; }
+.campus-atlas__route-street { stroke: var(--atlas-route); stroke-width: 5.3; }
+.campus-atlas__position, .campus-atlas__door, .campus-atlas__dining { stroke: var(--color-surface); stroke-width: 2; pointer-events: none; }
+.campus-atlas__position { fill: var(--color-primary-strong); }
+.campus-atlas__door { fill: var(--atlas-door); }
+.campus-atlas__dining { fill: var(--atlas-route); }
+
+.campus-atlas__north {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  display: grid;
+  justify-items: center;
+  gap: 0.1rem;
+  color: var(--atlas-ink);
+  font-size: var(--font-size-badge);
+  font-weight: 800;
+  pointer-events: none;
+}
+.campus-atlas__north span {
+  width: 0;
+  height: 0;
+  border-inline: 5px solid transparent;
+  border-bottom: 12px solid var(--atlas-ink);
+}
+.campus-atlas__zoom {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+.campus-atlas__zoom button {
+  border: 0;
+  border-radius: 8px;
+  min-width: 32px;
+  min-height: 32px;
+  background: transparent;
+  color: var(--color-primary);
+  padding: 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.campus-atlas__zoom button:last-child { font-size: var(--font-size-subtext); }
+.campus-atlas__zoom button:hover:not(:disabled) { background: var(--color-primary-soft); }
+.campus-atlas__zoom button:disabled { color: var(--color-muted); opacity: 0.55; cursor: default; }
+.campus-atlas__legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 0.85rem;
+  row-gap: 0.35rem;
+  margin-top: 0.55rem;
+  font-size: var(--font-size-subtext);
+  color: var(--color-muted);
+}
+.campus-atlas__legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.campus-atlas__legend a { margin-left: auto; color: inherit; font-size: var(--font-size-badge); }
+.campus-atlas__key { display: inline-block; width: 1.1rem; border-top: 2px solid var(--atlas-walk); }
+.campus-atlas__key--route { border-top-color: var(--atlas-route); }
+.campus-atlas__key--door { width: 0.45rem; height: 0.45rem; border: 0; border-radius: 50%; background: var(--atlas-door); }

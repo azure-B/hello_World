@@ -1,0 +1,59 @@
+<section id="campus-model-performance" data-viz-composition>
+  <div class="viz-controls" aria-label="그래프 보기 설정">
+    <label class="form-label">평가 구간
+      <select class="form-select">
+        <option value="0" selected>전체 4개 구간</option>
+        <option value="1">본부동 → 백석홀</option>
+        <option value="2">목양관 1 → 5층</option>
+        <option value="3">진리관 1 → 5층</option>
+        <option value="4">본부동 1 → 5층</option>
+      </select>
+    </label>
+    <label class="form-label">오차 지표
+      <select class="form-select">
+        <option value="MAE" selected>MAE (평균 절대 오차)</option>
+        <option value="RMSE">RMSE (제곱평균제곱근 오차)</option>
+      </select>
+    </label>
+  </div>
+  <div data-viz-container></div>
+  <script type="application/json" data-viz-chart data-state="0|MAE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 MAE 0.9531분 · 평가 288건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 MAE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 MAE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,0.9531],["베이지안 선형회귀",0.42,0.9601],["결정트리",0.426,0.9602],["일반 선형회귀",0.426,0.9602],["랜덤포레스트",0.462,0.9608],["SVR",1.17,0.9726],["k-최근접 이웃",1.236,0.9737]]}</script>
+  <script type="application/json" data-viz-chart data-state="0|RMSE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 RMSE 1.3212분 · 평가 288건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 RMSE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 RMSE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,1.3212],["베이지안 선형회귀",-3.414,1.2643],["결정트리",-3.414,1.2643],["일반 선형회귀",-3.414,1.2643],["랜덤포레스트",-3.372,1.265],["SVR",-0.69,1.3097],["k-최근접 이웃",-1.83,1.2907]]}</script>
+  <script type="application/json" data-viz-chart data-state="1|MAE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 MAE 1.1042분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 MAE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 MAE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,1.1042],["베이지안 선형회귀",-5.898,1.0059],["결정트리",-5.904,1.0058],["일반 선형회귀",-5.904,1.0058],["랜덤포레스트",-5.946,1.0051],["SVR",-0.672,1.093],["k-최근접 이웃",-6.324,0.9988]]}</script>
+  <script type="application/json" data-viz-chart data-state="1|RMSE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 RMSE 1.2870분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 RMSE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 RMSE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,1.287],["베이지안 선형회귀",-9.888,1.1222],["결정트리",-9.894,1.1221],["일반 선형회귀",-9.894,1.1221],["랜덤포레스트",-9.942,1.1213],["SVR",-2.166,1.2509],["k-최근접 이웃",-8.112,1.1518]]}</script>
+  <script type="application/json" data-viz-chart data-state="2|MAE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 MAE 0.5069분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 MAE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 MAE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,0.5069],["베이지안 선형회귀",0.132,0.5091],["결정트리",0.144,0.5093],["일반 선형회귀",0.144,0.5093],["랜덤포레스트",0.144,0.5093],["SVR",2.178,0.5432],["k-최근접 이웃",0.558,0.5162]]}</script>
+  <script type="application/json" data-viz-chart data-state="2|RMSE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 RMSE 0.6796분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 RMSE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 RMSE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,0.6796],["베이지안 선형회귀",-9.954,0.5137],["결정트리",-9.954,0.5137],["일반 선형회귀",-9.954,0.5137],["랜덤포레스트",-9.954,0.5137],["SVR",-2.31,0.6411],["k-최근접 이웃",-8.892,0.5314]]}</script>
+  <script type="application/json" data-viz-chart data-state="3|MAE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 MAE 0.4097분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 MAE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 MAE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,0.4097],["베이지안 선형회귀",4.83,0.4902],["결정트리",4.86,0.4907],["일반 선형회귀",4.86,0.4907],["랜덤포레스트",4.83,0.4902],["SVR",1.17,0.4292],["k-최근접 이웃",4.722,0.4884]]}</script>
+  <script type="application/json" data-viz-chart data-state="3|RMSE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 RMSE 0.6374분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 RMSE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 RMSE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,0.6374],["베이지안 선형회귀",-7.998,0.5041],["결정트리",-7.998,0.5041],["일반 선형회귀",-7.998,0.5041],["랜덤포레스트",-7.992,0.5042],["SVR",-3.408,0.5806],["k-최근접 이웃",-8.088,0.5026]]}</script>
+  <script type="application/json" data-viz-chart data-state="4|MAE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 MAE 1.7917분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 MAE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 MAE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,1.7917],["베이지안 선형회귀",2.61,1.8352],["결정트리",2.61,1.8352],["일반 선형회귀",2.61,1.8352],["랜덤포레스트",2.808,1.8385],["SVR",1.998,1.825],["k-최근접 이웃",5.97,1.8912]]}</script>
+  <script type="application/json" data-viz-chart data-state="4|RMSE">{"id":"movement-model-error","title":"이동시간 예측 모델 성능","description":"중앙값 기준 RMSE 2.1115분 · 평가 72건 · 음수일수록 기준보다 오차가 작음","height":325,"spec":{"type":"horizontalBar","y":"모델","x":"차이","xLabel":"중앙값 대비 RMSE 차이 (초)","showValues":true,"valueFormat":{"style":"decimal","maximumFractionDigits":2},"tooltipFields":[{"field":"오차","label":"모델 RMSE (분)"}]},"columns":["모델","차이","오차"],"rows":[["구간별 중앙값",0,2.1115],["베이지안 선형회귀",2.22,2.1485],["결정트리",2.22,2.1485],["일반 선형회귀",2.22,2.1485],["랜덤포레스트",2.352,2.1507],["SVR",1.278,2.1328],["k-최근접 이웃",4.794,2.1914]]}</script>
+</section>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.6.5/element.js";
+  const root = document.getElementById("campus-model-performance");
+  const inputs = Array.from(root.querySelectorAll("select"));
+  const configNodes = new Map(Array.from(root.querySelectorAll("[data-viz-chart]"), node => [node.dataset.state, node]));
+  const keyFor = values => values.join("|");
+  const selections = () => inputs.map(input => input.value);
+  const configFor = values => JSON.parse(configNodes.get(keyFor(values)).textContent);
+  function restore(snapshot) {
+    const values = snapshot?.modelContent?.selection;
+    if (!Array.isArray(values) || values.some(value => typeof value !== "string") ||
+        values.length !== inputs.length || !configNodes.has(keyFor(values))) return;
+    inputs.forEach((input, index) => { input.value = values[index]; });
+  }
+  restore(window.openai?.widgetState);
+  const chart = mountChart(root.querySelector("[data-viz-container]"), configFor(selections()));
+  const listeners = new AbortController();
+  root.addEventListener("change", event => {
+    if (!inputs.includes(event.target)) return;
+    const values = selections();
+    chart.config = configFor(values);
+    window.openai?.setWidgetState?.({ modelContent: { selection: values } })?.catch(() => {});
+  }, { signal: listeners.signal });
+  window.addEventListener("openai:set_globals", event => {
+    restore(event.detail?.globals?.widgetState);
+    chart.config = configFor(selections());
+  }, { signal: listeners.signal });
+  window.addEventListener("pagehide", () => listeners.abort(), { once: true });
+</script>

@@ -1,0 +1,43 @@
+.pocket { max-width: 580px; margin: 0 auto; padding: 18px 16px 36px; font-size: 15px; }
+.pocket-tabs { display: flex; gap: 8px; margin: 0 0 4px; }
+.pocket-tabs button {
+  flex: 1;
+  padding: 9px;
+  border-radius: 7px;
+  background: white;
+  font: inherit;
+  font-weight: 650;
+  border: 1px solid #9eb4c4;
+  color: inherit;
+}
+.pocket-tabs button.is-active {
+  background: #16534e;
+  border-color: #16534e;
+  color: #fff;
+}
+.pocket header { padding: 6px 4px 12px; }
+.pocket header p, .pocket .course span, .pocket small { color: #496179; }
+.pocket h1 { font-size: 1.65rem; margin: 2px 0; }
+.pocket h2 { font-size: 1.15rem; margin: 0 0 12px; }
+.pocket h3 { font-size: 1rem; margin: 4px 0; }
+.pocket p { margin: 6px 0; line-height: 1.45; }
+.pocket .campus-panel section { background: white; border: 1px solid #d7e1e8; border-radius: 16px; margin: 12px 0; padding: 16px; }
+.pocket .trip { border-top: 4px solid #16534e; }
+.pocket .eta { display: block; color: #16534e; font-size: 1.35rem; margin-top: 13px; }
+.pocket label { display: block; margin: 14px 0 4px; font-weight: 650; }
+.pocket select { padding: 9px; width: 100%; border-radius: 7px; background: white; font: inherit; border: 1px solid #9eb4c4; }
+.pocket .day { padding: 10px 0; border-top: 1px solid #d7e1e8; }
+.pocket .course { display: grid; text-align: left; gap: 3px; padding: 8px 0; width: 100%; border: 0; background: transparent; color: inherit; font: inherit; }
+.pocket .course span, .pocket .course small { font-size: .84rem; }
+.offline-ml__slow { display: block; margin: 14px 0 4px; font-weight: 650; }
+.offline-ml__slow input {
+  display: block;
+  margin-top: 4px;
+  padding: 9px;
+  width: 100%;
+  border-radius: 7px;
+  background: white;
+  font: inherit;
+  border: 1px solid #9eb4c4;
+  box-sizing: border-box;
+}

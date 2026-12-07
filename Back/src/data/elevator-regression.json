@@ -1,0 +1,9 @@
+{
+  "model": "svr_rbf",
+  "participants": 72,
+  "ascentMinutes": {
+    "bldg-mogyang": 3.100528094852645,
+    "bldg-truth": 3.0996479409490054,
+    "bldg-hq": 7.899647933417342
+  }
+}

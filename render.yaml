@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: baekseok-api
+    runtime: node
+    plan: free
+    rootDir: Back
+    buildCommand: npm install && npx tsc
+    startCommand: node dist/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: EMBEDDING_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5-mini
+      - key: EMBEDDING_MODEL
+        value: text-embedding-3-small
+      - key: KAKAO_REST_API_KEY
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true

@@ -1,0 +1,23 @@
+node_modules/
+dist/
+Front/publish/
+Front/android/.tmp-web/
+Front/android/app/build/
+.env
+.env.local
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+Back/data/ml-obs.sqlite
+Back/data/ml-obs.sqlite-*
+/Back/data/survey-seed.json
+/Back/supabase/.temp/
+/Back/supabase/ml_observations_with_survey_seed.sql
+/*설문 (추첨 5명 커피 기프티콘).xlsx
+# Render/GitHub 푸시용 — wav 데이터셋은 레포에서 제외 (수백 MB)
+/audio/
+*.wav
+*.WAV

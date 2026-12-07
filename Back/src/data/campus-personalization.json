@@ -1,0 +1,40 @@
+{
+  "userId": "mocked_user_id",
+  "movementModel": "구간 중앙값",
+  "mealModel": "5주 · MLE 선형회귀",
+  "movement": [
+    {
+      "fromBuilding": "bldg-hq",
+      "fromFloor": null,
+      "toBuilding": "bldg-hall",
+      "toFloor": null,
+      "minutes": 7.0,
+      "samples": 72
+    },
+    {
+      "fromBuilding": "bldg-mogyang",
+      "fromFloor": 1,
+      "toBuilding": "bldg-mogyang",
+      "toFloor": 5,
+      "minutes": 3.0,
+      "samples": 72
+    },
+    {
+      "fromBuilding": "bldg-truth",
+      "fromFloor": 1,
+      "toBuilding": "bldg-truth",
+      "toFloor": 5,
+      "minutes": 3.0,
+      "samples": 72
+    },
+    {
+      "fromBuilding": "bldg-hq",
+      "fromFloor": 1,
+      "toBuilding": "bldg-hq",
+      "toFloor": 5,
+      "minutes": 8.0,
+      "samples": 72
+    }
+  ],
+  "mealMinutes": 24.38
+}
