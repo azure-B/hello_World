@@ -34,8 +34,10 @@ function pad2(n: number) {
   return String(n).padStart(2, '0');
 }
 
+/** Render(UTC)에서도 한국 벽시계 HH:mm — getHours()면 15시 수업이 05:55 권장으로 깨짐 */
 function formatHm(date: Date) {
-  return `${pad2(date.getHours())}:${pad2(date.getMinutes())}`;
+  const kst = new Date(date.getTime() + 9 * 60 * 60 * 1000)
+  return `${pad2(kst.getUTCHours())}:${pad2(kst.getUTCMinutes())}`
 }
 
 function weekdayMon1FromKst(date: Date) {
