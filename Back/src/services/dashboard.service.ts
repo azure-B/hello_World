@@ -7,6 +7,22 @@ function parseTitle(title = '') {
   return { name, room };
 }
 
+/** DB naive KST / Z / +09 → 서울 벽시계 시·분·요일 */
+function kstWall(raw: string) {
+  const s = String(raw || '').trim();
+  const hasTz = /Z$/i.test(s) || /[+-]\d{2}:\d{2}$/.test(s);
+  if (hasTz) {
+    const instant = new Date(s);
+    if (Number.isNaN(instant.getTime())) return null;
+    const kst = new Date(instant.getTime() + 9 * 60 * 60 * 1000);
+    return { hours: kst.getUTCHours(), minutes: kst.getUTCMinutes(), dow: kst.getUTCDay() };
+  }
+  const m = s.match(/^(\d{4})-(\d{2})-(\d{2})[T\s](\d{2}):(\d{2})/);
+  if (!m) return null;
+  const local = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), 12, 0, 0, 0);
+  return { hours: Number(m[4]), minutes: Number(m[5]), dow: local.getDay() };
+}
+
 /** CLASS는 요일·시각 템플릿으로 오늘에 투영. 그 외는 오늘 날짜만. */
 function projectOntoToday(schedules: any[] = [], buildingMap: Record<string, string> = {}) {
   const now = new Date();
@@ -22,9 +38,16 @@ function projectOntoToday(schedules: any[] = [], buildingMap: Record<string, str
     if (Number.isNaN(startSrc.getTime())) continue;
 
     if (item.type === 'CLASS' || item.type === 'WEEKLY' || !item.type) {
-      if (startSrc.getDay() !== dow) continue;
-      const startAt = new Date(day.getFullYear(), day.getMonth(), day.getDate(), startSrc.getHours(), startSrc.getMinutes(), 0, 0);
-      let endAt = new Date(day.getFullYear(), day.getMonth(), day.getDate(), endSrc.getHours(), endSrc.getMinutes(), 0, 0);
+      const wall = kstWall(item.startAt);
+      const wallEnd = kstWall(item.endAt || item.startAt);
+      const srcDow = wall ? wall.dow : startSrc.getDay();
+      if (srcDow !== dow) continue;
+      const sh = wall ? wall.hours : startSrc.getHours();
+      const sm = wall ? wall.minutes : startSrc.getMinutes();
+      const eh = wallEnd ? wallEnd.hours : endSrc.getHours();
+      const em = wallEnd ? wallEnd.minutes : endSrc.getMinutes();
+      const startAt = new Date(day.getFullYear(), day.getMonth(), day.getDate(), sh, sm, 0, 0);
+      let endAt = new Date(day.getFullYear(), day.getMonth(), day.getDate(), eh, em, 0, 0);
       if (endAt <= startAt) endAt = new Date(endAt.getTime() + 60 * 60 * 1000);
       const { name, room } = parseTitle(item.title);
       projected.push({

@@ -1,6 +1,6 @@
 {
   "userId": "mocked_user_id",
-  "movementModel": "구간 중앙값",
+  "movementModel": "혼잡단계별 구간 중앙값 (이상치 제외)",
   "mealModel": "5주 · MLE 선형회귀",
   "movement": [
     {
@@ -17,7 +17,9 @@
       "toBuilding": "bldg-mogyang",
       "toFloor": 5,
       "minutes": 3.0,
-      "samples": 72
+      "samples": 72,
+      "byLevel": [2.7, 3.0, 3.4],
+      "samplesByLevel": [24, 24, 24]
     },
     {
       "fromBuilding": "bldg-truth",
@@ -25,15 +27,19 @@
       "toBuilding": "bldg-truth",
       "toFloor": 5,
       "minutes": 3.0,
-      "samples": 72
+      "samples": 72,
+      "byLevel": [2.7, 3.0, 3.4],
+      "samplesByLevel": [24, 24, 24]
     },
     {
       "fromBuilding": "bldg-hq",
       "fromFloor": 1,
       "toBuilding": "bldg-hq",
       "toFloor": 5,
-      "minutes": 8.0,
-      "samples": 72
+      "minutes": 4.2,
+      "samples": 134,
+      "byLevel": [4.2, 7.5, 8.7],
+      "samplesByLevel": [127, 2, 5]
     }
   ],
   "mealMinutes": 24.38

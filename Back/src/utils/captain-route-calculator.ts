@@ -38,14 +38,21 @@ function formatHm(date: Date) {
   return `${pad2(date.getHours())}:${pad2(date.getMinutes())}`;
 }
 
-function weekdayMon1(date: Date) {
-  const d = date.getDay();
+function weekdayMon1FromKst(date: Date) {
+  const kst = new Date(date.getTime() + 9 * 60 * 60 * 1000);
+  const d = kst.getUTCDay();
   return d === 0 ? 7 : d;
 }
 
+function kstHour(date: Date) {
+  const kst = new Date(date.getTime() + 9 * 60 * 60 * 1000);
+  return kst.getUTCHours();
+}
+
 function lookupElevator(buildingId: string, classStart: Date) {
-  const day = weekdayMon1(classStart);
-  const hour = classStart.getHours();
+  // nextClassStartAt 이 UTC Z 로 오면 getHours()는 서버 TZ(Render=UTC)에서 깨짐 → KST 벽시계 사용
+  const day = weekdayMon1FromKst(classStart);
+  const hour = kstHour(classStart);
   const slot = ELEVATOR_WAIT_SLOTS.find(
     (s) => s.buildingId === buildingId && s.day === day && s.hour === hour,
   );
@@ -265,9 +272,29 @@ export const calculateRouteAndLateness = async (input: RouteLatenessInput, profi
     : (classStart.getTime() - now.getTime()) / (1000 * 60);
 
   const elev = lookupElevator(nextClassBuildingId, classStart);
+  // 이미 목적 건물 안이면 도보 0 (GPS 노이즈로 7분+층8분=15분 나오는 것 방지)
+  const sameBuilding = Boolean(
+    (fromBuildingId && fromBuildingId === nextClassBuildingId)
+    || (currentBuildingId && currentBuildingId === nextClassBuildingId),
+  );
+  if (sameBuilding) {
+    travelMinutes = 0;
+    walkingMinutes = 0;
+    walkingMeters = 0;
+    walkingSource = 'campus-edge';
+  }
   const confirmedOrigin = campus.mode === 'direct' && currentBuildingId === fromBuildingId ? fromBuildingId : undefined;
-  const floorTrip = classroomTrip(nextClassBuildingId, input.nextClassFloor, confirmedOrigin,
-    confirmedOrigin ? input.currentFloor : undefined, now, travelMinutes, profile);
+  // 층 혼잡은 «지금»이 아니라 건물 도착·수업 시각 기준으로 (한산 금15에 월요 혼잡 안 섞임)
+  const floorAt = Number.isNaN(classStart.getTime()) ? now : classStart;
+  const floorTrip = classroomTrip(
+    nextClassBuildingId,
+    input.nextClassFloor,
+    confirmedOrigin ?? (sameBuilding ? nextClassBuildingId : undefined),
+    confirmedOrigin || sameBuilding ? input.currentFloor : undefined,
+    floorAt,
+    travelMinutes,
+    profile,
+  );
   const elevatorMinutes = floorTrip ? floorTrip.arrival?.minutes ?? 0 : elev.elevatorMinutes;
   const totalMinutes = Math.round((travelMinutes + (floorTrip?.departure?.minutes ?? 0) + elevatorMinutes) * 100) / 100;
   const targetLabel = floorTrip ? (floorTrip.floor == null ? '수업 건물' : '강의실 층') : '강의실';
